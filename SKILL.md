@@ -66,6 +66,8 @@ Standalone workspace: `D:\blender\roblox-story-vault\`
 
 ## 14 `cpp-3d-styles` Lighting Presets (`luau/StylePresets/`)
 
+> **Style Selection Rule:** Check the 14 ready-made `luau/StylePresets/` modules first. If a new episode needs a different look, query `catalog/styles_catalog.json` via `py -3.14 pipeline/find_style.py` (`--mood`, `--light`, `--camera`, `--color`, `--query`). Only translate and test the single tailored Luau preset needed for that episode — never bulk-convert all 630 recipes.
+
 | Module | ID | Mood / Beat |
 |---|---|---|
 | `WetNeon503.lua` | #503 | Dreamlike rainy neon street, cyan/red/gold wet glow |

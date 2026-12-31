@@ -1,0 +1,6302 @@
+[
+ {
+  "id": 1,
+  "name": "Chased brass marquetry",
+  "family": "Materials",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "Gold bands travel from a streamlined engine into the ribs of a station."
+ },
+ {
+  "id": 2,
+  "name": "Pulled amber",
+  "family": "Materials",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Glossy webs break down into fine threads between rough solids."
+ },
+ {
+  "id": 3,
+  "name": "Standing quillwork",
+  "family": "Paper",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "A shelf of coloured paper turns edge on and blooms into lace."
+ },
+ {
+  "id": 4,
+  "name": "Thumbprint clay",
+  "family": "Puppetry",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "A soft pressed face holds still while tiny airborne spokes keep moving."
+ },
+ {
+  "id": 5,
+  "name": "Soot in the sun",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Pan",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A flock draws a moving window around the hunter."
+ },
+ {
+  "id": 6,
+  "name": "Orbital backlight",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "A single shadow knits a rising moon to a sheet of tumbling ice."
+ },
+ {
+  "id": 7,
+  "name": "Furnace halation",
+  "family": "Materials",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Emissive",
+  "color": "Orange",
+  "summary": "Two blows leave a permanent change in a luminous billet."
+ },
+ {
+  "id": 8,
+  "name": "Sunlit impasto",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Raised oil ridges stay crisp under the flicker of translucent wings."
+ },
+ {
+  "id": 9,
+  "name": "Cathedral flash glass",
+  "family": "Optics",
+  "mood": "Awe",
+  "camera": "Follow",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "The same pattern reads as architecture and then as a living wing."
+ },
+ {
+  "id": 10,
+  "name": "Cable-knit relief",
+  "family": "Textile",
+  "mood": "Awe",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "A working zip opens a valley of pleated fabric."
+ },
+ {
+  "id": 11,
+  "name": "Slipstream basalt",
+  "family": "Cinematography",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Backlit",
+  "color": "Blue",
+  "summary": "Ribbed orange cloth stays sharp while the canyon streaks past."
+ },
+ {
+  "id": 12,
+  "name": "Glacial backlight",
+  "family": "Atmosphere",
+  "mood": "Awe",
+  "camera": "Fly through",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A passing veil of snow clears to expose a backlit saddle."
+ },
+ {
+  "id": 13,
+  "name": "Pelagic silver",
+  "family": "Nature",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Underwater",
+  "color": "Blue",
+  "summary": "Rolling flanks light up a corridor as thousands of fish bank. The flash travels with the school itself."
+ },
+ {
+  "id": 14,
+  "name": "Flock sculpture",
+  "family": "Surrealism",
+  "mood": "Awe",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "Hundreds of quick wingbeats describe one slow wingbeat."
+ },
+ {
+  "id": 15,
+  "name": "Gilt smalti",
+  "family": "Materials",
+  "mood": "Mischievous",
+  "camera": "Locked",
+  "light": "Firelight",
+  "color": "Orange",
+  "summary": "A candle switches hundreds of little cheek highlights off and on."
+ },
+ {
+  "id": 16,
+  "name": "Hammered sunlight",
+  "family": "Graphics",
+  "mood": "Awe",
+  "camera": "Pull back",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "Over a thousand raised metal discs resolve into a single sunburst."
+ },
+ {
+  "id": 17,
+  "name": "Attic red figure",
+  "family": "Sculpture",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A painted sea leaves its pot with the ship still rowing across it."
+ },
+ {
+  "id": 18,
+  "name": "Chased silver",
+  "family": "Sculpture",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Chiaroscuro",
+  "color": "Neutral",
+  "summary": "Thin silver highlights trace a coiled neck into a black pool."
+ },
+ {
+  "id": 19,
+  "name": "Folded brass automata",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Bent metal feathers split a broad workshop reflection into moving slivers."
+ },
+ {
+  "id": 20,
+  "name": "Gilded civic relief",
+  "family": "Architecture",
+  "mood": "Elegant",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "Pairs of gilded trusses part to frame a growing bow."
+ },
+ {
+  "id": 21,
+  "name": "Solarised silver",
+  "family": "Cinematography",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Reflected",
+  "color": "Neutral",
+  "summary": "Reversed highlights draw a silver edge around a deadpan overtake."
+ },
+ {
+  "id": 22,
+  "name": "Silk on china",
+  "family": "Textile",
+  "mood": "Elegant",
+  "camera": "Overhead",
+  "light": "Studio",
+  "color": "Pink",
+  "summary": "A continuous stitch reunites a fractured embroidered picture."
+ },
+ {
+  "id": 23,
+  "name": "Monumental letterpress",
+  "family": "Architecture",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "Printed letterforms become heavy moving architecture."
+ },
+ {
+  "id": 24,
+  "name": "Fore-edge surfing",
+  "family": "Paper",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Teal",
+  "summary": "A printed coastline climbs the inside of a breaking wave."
+ },
+ {
+  "id": 25,
+  "name": "Solar flux filaments",
+  "family": "Science",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "False colour",
+  "color": "Red",
+  "summary": "Threads of light pinch together and shed a ring. Colour shows which way the plasma moves, and overlapping strands make the brightest knots."
+ },
+ {
+  "id": 26,
+  "name": "Marble tesserae",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A pavement picture lifts bodily from its own grout lines."
+ },
+ {
+  "id": 27,
+  "name": "Moonlit brocade",
+  "family": "Textile",
+  "mood": "Dreamlike",
+  "camera": "Tilt",
+  "light": "Transmitted",
+  "color": "Red",
+  "summary": "Moonlight catches billowing embroidered hems before floating lanterns fill the gap."
+ },
+ {
+  "id": 28,
+  "name": "Banded carnelian",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Mineral stripes trace the original arch even as its blocks rotate into surf."
+ },
+ {
+  "id": 29,
+  "name": "Sourdough puppetry",
+  "family": "Puppetry",
+  "mood": "Tender",
+  "camera": "Pull back",
+  "light": "Firelight",
+  "color": "Orange",
+  "summary": "Flour islands break apart as a bread animal rises."
+ },
+ {
+  "id": 30,
+  "name": "Broken gilt",
+  "family": "Materials",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A gold point opens lacquered wood into curling feathered strips."
+ },
+ {
+  "id": 31,
+  "name": "Marbled crema",
+  "family": "Materials",
+  "mood": "Elegant",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A moving source pushes earlier deposits into nested crescents."
+ },
+ {
+  "id": 32,
+  "name": "Limewash automata",
+  "family": "Architecture",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "A painted waterfront hinges open above its shattered reflection."
+ },
+ {
+  "id": 33,
+  "name": "Echo contours",
+  "family": "Graphics",
+  "mood": "Tender",
+  "camera": "Orbit",
+  "light": "Emissive",
+  "color": "Teal",
+  "summary": "A pulse disturbs the contour spacing of two figures and leaves a coloured trace."
+ },
+ {
+  "id": 34,
+  "name": "Salt mirror",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Red",
+  "summary": "A mirror surface doubles the abrupt expansion of a drag chute."
+ },
+ {
+  "id": 35,
+  "name": "Cane and candlelight",
+  "family": "Paper",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Night",
+  "color": "Orange",
+  "summary": "Light runs under ribbed tissue from a kiss to the tail."
+ },
+ {
+  "id": 36,
+  "name": "Moonlit mezzotint",
+  "family": "Print",
+  "mood": "Eerie",
+  "camera": "Tilt",
+  "light": "Night",
+  "color": "Neutral",
+  "summary": "A silver canopy turns to black ink as the wind carries it beyond the lamps."
+ },
+ {
+  "id": 37,
+  "name": "Sheared mohair marionettes",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A moving comb exchanges long curling fibre bundles for prickly dots."
+ },
+ {
+  "id": 38,
+  "name": "Airbrushed railway poster",
+  "family": "Architecture",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Gold",
+  "summary": "A familiar railway opens onto fields that climb the inside of a drum."
+ },
+ {
+  "id": 39,
+  "name": "Gilded flower porcelain",
+  "family": "Materials",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A lid carries its reflected window light from vessel to headdress."
+ },
+ {
+  "id": 40,
+  "name": "Thermal survey",
+  "family": "Science",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "False colour",
+  "color": "Orange",
+  "summary": "A seam of white heat opens under purple crust before throwing cooling fragments into the air."
+ },
+ {
+  "id": 41,
+  "name": "Living pin screen",
+  "family": "Sculpture",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "A continuous expression emerges from moving polished pin heads."
+ },
+ {
+  "id": 42,
+  "name": "Prismatic lantern glass",
+  "family": "Optics",
+  "mood": "Dreamlike",
+  "camera": "Pull back",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "A travelling filament lights a cut glass bloom from below."
+ },
+ {
+  "id": 43,
+  "name": "Fluted moon silk",
+  "family": "Nature",
+  "mood": "Dreamlike",
+  "camera": "Orbit",
+  "light": "Transmitted",
+  "color": "Teal",
+  "summary": "Cool light runs along pleats as successive whorls turn towards the lens."
+ },
+ {
+  "id": 44,
+  "name": "Velvet weather",
+  "family": "Puppetry",
+  "mood": "Kinetic",
+  "camera": "Push in",
+  "light": "Night",
+  "color": "Orange",
+  "summary": "A stage storm twists the theatre’s own fabric into a funnel."
+ },
+ {
+  "id": 45,
+  "name": "Tooled saddle leather",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Waxed stitches and brass eyelets turn a tossed horseshoe into saddlework."
+ },
+ {
+  "id": 46,
+  "name": "Sunlit cells",
+  "family": "Materials",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "A dark cut face becomes luminous as it turns into the light."
+ },
+ {
+  "id": 47,
+  "name": "Wicker and embers",
+  "family": "Sculpture",
+  "mood": "Eerie",
+  "camera": "Orbit",
+  "light": "Firelight",
+  "color": "Orange",
+  "summary": "A woven face glows through its sockets before the mouth tears open."
+ },
+ {
+  "id": 48,
+  "name": "Ember stipple",
+  "family": "Surrealism",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Emissive",
+  "color": "Red",
+  "summary": "A constellation of ember points holds the shape of a predator beside a cyan escape trail."
+ },
+ {
+  "id": 49,
+  "name": "Pearl aerostats",
+  "family": "Surrealism",
+  "mood": "Dreamlike",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Blue",
+  "summary": "An eclipse turns a pale airborne whale into a deep blue lantern."
+ },
+ {
+  "id": 50,
+  "name": "Corrugated theatre",
+  "family": "Puppetry",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The same hollow packaging board makes masonry and a snapping jaw."
+ },
+ {
+  "id": 51,
+  "name": "Venetian latticino",
+  "family": "Sculpture",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "Coloured glass threads wind around a hat and reappear as the curls of its new owner."
+ },
+ {
+  "id": 52,
+  "name": "Mineral radiography",
+  "family": "Science",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Transmitted",
+  "color": "Teal",
+  "summary": "A stress pulse reveals machinery through a mineral wall."
+ },
+ {
+  "id": 53,
+  "name": "Chitin interference",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The shell slides through spectral colours while the load flashes in discrete facets."
+ },
+ {
+  "id": 54,
+  "name": "Sequential trichrome",
+  "family": "Optics",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Overcast",
+  "color": "Blue",
+  "summary": "Fast edges split into three colours while stationary edges stay aligned."
+ },
+ {
+  "id": 55,
+  "name": "Wind-cut salt relief",
+  "family": "Sculpture",
+  "mood": "Awe",
+  "camera": "Fly through",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A carved palace steps over the lens and leaves powder suspended behind each sole."
+ },
+ {
+  "id": 56,
+  "name": "Sugar and flame",
+  "family": "Materials",
+  "mood": "Tender",
+  "camera": "Track",
+  "light": "Firelight",
+  "color": "Orange",
+  "summary": "A travelling flame leaves a permanent brown trail on twisted ridges."
+ },
+ {
+  "id": 57,
+  "name": "Piped gingerbread",
+  "family": "Materials",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Confectionery piping becomes a rolling mountain of snow."
+ },
+ {
+  "id": 58,
+  "name": "Transonic telephoto",
+  "family": "Atmosphere",
+  "mood": "Kinetic",
+  "camera": "Pan",
+  "light": "Backlit",
+  "color": "Neutral",
+  "summary": "A passing aircraft writes its bank into two thinning threads of moisture."
+ },
+ {
+  "id": 59,
+  "name": "Interference stain",
+  "family": "Science",
+  "mood": "Quiet",
+  "camera": "Overhead",
+  "light": "Transmitted",
+  "color": "Gold",
+  "summary": "A pale blue cell pinches apart under coloured relief with a thread still joining the halves."
+ },
+ {
+  "id": 60,
+  "name": "Umber glazes",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Red",
+  "summary": "A moving shadow crosses a glazed portrait just before the model catches its source."
+ },
+ {
+  "id": 61,
+  "name": "Lapis filigree",
+  "family": "Materials",
+  "mood": "Tense",
+  "camera": "Overhead",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "Two silk sails draw their near miss in gold wire across polished lapis."
+ },
+ {
+  "id": 62,
+  "name": "Refracted blue",
+  "family": "Nature",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Underwater",
+  "color": "Blue",
+  "summary": "One pattern of light reaches the descending swimmer and the marker below, even as they move apart."
+ },
+ {
+  "id": 63,
+  "name": "Brilliant cut",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A red faceted centre settles before the surrounding diamond petals open."
+ },
+ {
+  "id": 64,
+  "name": "Faceted gouache",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Broken indigo contours hold bright painted planes together through a leap."
+ },
+ {
+  "id": 65,
+  "name": "Red earth fresco",
+  "family": "Painting",
+  "mood": "Tender",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Oxide washes wrap around the folds of a moving animal."
+ },
+ {
+  "id": 66,
+  "name": "Occultation plate",
+  "family": "Optics",
+  "mood": "Eerie",
+  "camera": "Pan",
+  "light": "Backlit",
+  "color": "Teal",
+  "summary": "A segmented mirror briefly encircles the dark centre of a gravitational lens."
+ },
+ {
+  "id": 67,
+  "name": "Fissured limestone",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Emissive",
+  "color": "Gold",
+  "summary": "A branching incandescent fracture wakes a weathered stone head."
+ },
+ {
+  "id": 68,
+  "name": "Crossed polarisers",
+  "family": "Science",
+  "mood": "Tense",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Blue",
+  "summary": "Stress bands crowd around holes and vanish when the load releases."
+ },
+ {
+  "id": 69,
+  "name": "Palladium micrograph",
+  "family": "Science",
+  "mood": "Awe",
+  "camera": "Change focus",
+  "light": "Chiaroscuro",
+  "color": "Neutral",
+  "summary": "Silver ridges roll back to release grains with dark cellular pits."
+ },
+ {
+  "id": 70,
+  "name": "Airborne resist dye",
+  "family": "Textile",
+  "mood": "Playful",
+  "camera": "Tilt",
+  "light": "Transmitted",
+  "color": "Teal",
+  "summary": "A flat printed fish becomes a hollow sleeve in a gust."
+ },
+ {
+  "id": 71,
+  "name": "Phosphor contouring",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "Horizontal luminous sections describe a gallop through moving bands of light."
+ },
+ {
+  "id": 72,
+  "name": "Floodlit high speed",
+  "family": "Cinematography",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Night",
+  "color": "Neutral",
+  "summary": "A wet net brings a long shot right up against the lens."
+ },
+ {
+  "id": 73,
+  "name": "Rain lenses",
+  "family": "Optics",
+  "mood": "Dreamlike",
+  "camera": "Change focus",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "Inverted architecture joins inside sliding rain before the upright building comes into focus."
+ },
+ {
+  "id": 74,
+  "name": "Sunblasted fresco",
+  "family": "Painting",
+  "mood": "Tense",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Ochre dust consumes a white building in stages while blue shadows still describe its shape."
+ },
+ {
+  "id": 75,
+  "name": "Corona discharge",
+  "family": "Surrealism",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Emissive",
+  "color": "Pink",
+  "summary": "A tiny spark between noses lifts two entire heads of hair."
+ },
+ {
+  "id": 76,
+  "name": "Canopy gouache",
+  "family": "Painting",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A painted stone portrait splits to frame a distant sunlit sanctuary."
+ },
+ {
+  "id": 77,
+  "name": "Haunted parquet",
+  "family": "Optics",
+  "mood": "Eerie",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Neutral",
+  "summary": "A polished floor reveals an occupant missing from the room above."
+ },
+ {
+  "id": 78,
+  "name": "Combustion microscopy",
+  "family": "Materials",
+  "mood": "Quiet",
+  "camera": "Follow",
+  "light": "Firelight",
+  "color": "Orange",
+  "summary": "A granular red head ignites and remains legible as glowing cracks beneath smoke."
+ },
+ {
+  "id": 79,
+  "name": "Refracted breath",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Underwater",
+  "color": "Teal",
+  "summary": "A fish passes through a rising lens of air and sends a smaller one back."
+ },
+ {
+  "id": 80,
+  "name": "Amber stunt print",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Pan",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A sharp checker stripe cuts through warm dust and tumbling foreground fruit."
+ },
+ {
+  "id": 81,
+  "name": "Split brush ink",
+  "family": "Painting",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Overcast",
+  "color": "Red",
+  "summary": "Deep banks of black ink break into individual hairs at the end of each stroke."
+ },
+ {
+  "id": 82,
+  "name": "Raked glass apparition",
+  "family": "Optics",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Red",
+  "summary": "The stage remains visible through a dancing body whose hem rests on a far smaller pair of hands."
+ },
+ {
+  "id": 83,
+  "name": "Scrapyard shadow puppetry",
+  "family": "Puppetry",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "A swaying heap of rusty machinery comes into register for a single bite."
+ },
+ {
+  "id": 84,
+  "name": "Knife-edge schlieren",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Transmitted",
+  "color": "Teal",
+  "summary": "An invisible puff draws its own bright and dark edges as it crosses a luminous plate."
+ },
+ {
+  "id": 85,
+  "name": "Anamorphic freight graphics",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "A camera rising over ribbed roofs makes fragments of road paint snap together as a single traffic sign."
+ },
+ {
+  "id": 86,
+  "name": "Snell’s window",
+  "family": "Optics",
+  "mood": "Awe",
+  "camera": "Locked",
+  "light": "Underwater",
+  "color": "Gold",
+  "summary": "A circle of open sky breaks into mirror fragments as a nose crosses the waterline."
+ },
+ {
+  "id": 87,
+  "name": "Basalt shadow relief",
+  "family": "Sculpture",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "An ordinary shadow rears up in black columns and throws a second shadow of its own."
+ },
+ {
+  "id": 88,
+  "name": "Ballpoint tangles",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Blue scribbles swell with a breath, casting their own dense shadows where the coils crowd together."
+ },
+ {
+  "id": 89,
+  "name": "Foreground precipice",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Two precarious rooftops come apart sideways into a street model and a pair of modest stunt platforms."
+ },
+ {
+  "id": 90,
+  "name": "Porcelain lithophane grotto",
+  "family": "Optics",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "A warm portrait appears inside an unbroken wall as light takes shorter paths through the ceramic."
+ },
+ {
+  "id": 91,
+  "name": "Light in flight",
+  "family": "Optics",
+  "mood": "Dreamlike",
+  "camera": "Track",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "A bright point races down a folded light path and peels the dark from a curved subject in luminous slivers."
+ },
+ {
+  "id": 92,
+  "name": "Sunshade pictograms",
+  "family": "Graphics",
+  "mood": "Mischievous",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "A black shadow squints on the rippled pool surface while the swimming lanes and diving board hold still."
+ },
+ {
+  "id": 93,
+  "name": "Inferior mirage",
+  "family": "Optics",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A second gallop hangs upside down under the first until a low ridge cuts through the image."
+ },
+ {
+  "id": 94,
+  "name": "Load-bearing sunbeams",
+  "family": "Optics",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A beam hardens into a tread just before contact, then its illuminated ribs flex under the landing."
+ },
+ {
+  "id": 95,
+  "name": "White correction pen",
+  "family": "Graphics",
+  "mood": "Mischievous",
+  "camera": "Fly through",
+  "light": "Chiaroscuro",
+  "color": "Neutral",
+  "summary": "Interrupted white ridges tunnel into deep black until an upside-down face resolves between them."
+ },
+ {
+  "id": 96,
+  "name": "Burning back projection",
+  "family": "Cinematography",
+  "mood": "Mischievous",
+  "camera": "Locked",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A travelling street sticks, blisters and floods the painted bonnet with light while the driver carries on."
+ },
+ {
+  "id": 97,
+  "name": "Pierced terracotta",
+  "family": "Materials",
+  "mood": "Dreamlike",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "The hole pattern in a ceramic vessel breaks one light into a moving flood of bright ovals."
+ },
+ {
+  "id": 98,
+  "name": "Ripple caustics",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Teal",
+  "summary": "Concentrated light traces crossing wave fronts as they meet again at the opposite focus of a pool."
+ },
+ {
+  "id": 99,
+  "name": "Cylindrical mirror caricature",
+  "family": "Optics",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Gold",
+  "summary": "A seemingly careless splash of lipstick on a flat tray draws a precise kiss on a silver cylinder."
+ },
+ {
+  "id": 100,
+  "name": "Diving bell silver",
+  "family": "Optics",
+  "mood": "Tender",
+  "camera": "Follow",
+  "light": "Underwater",
+  "color": "Teal",
+  "summary": "A mirrored coat separates from the animal and keeps its shine as it inflates the roof."
+ },
+ {
+  "id": 101,
+  "name": "Two-colour shadow volumes",
+  "family": "Atmosphere",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "A smoky animal takes shape where two differently coloured lamps lose sight of the same point."
+ },
+ {
+  "id": 102,
+  "name": "Continuous vermilion contour",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "A single line travels round the joints and tightens to hairline pressure as it changes direction."
+ },
+ {
+  "id": 103,
+  "name": "Black velvet levitation",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Chiaroscuro",
+  "color": "Blue",
+  "summary": "The patent toes keep catching light even when the operators behind them disappear into their costumes."
+ },
+ {
+  "id": 104,
+  "name": "Flameworked glass calligraphy",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Track",
+  "light": "Transmitted",
+  "color": "Teal",
+  "summary": "Each bent glass sliver writes a different quivering line on the wall."
+ },
+ {
+  "id": 105,
+  "name": "Seismic relief",
+  "family": "Science",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "False colour",
+  "color": "Orange",
+  "summary": "Amber creases and blue hollows buckle a geological section as an explosion crosses the ridge."
+ },
+ {
+  "id": 106,
+  "name": "Couture in negative space",
+  "family": "Graphics",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "Two faces cut the waist and flare of an empty gown as a line of crimson light picks out its seams."
+ },
+ {
+  "id": 107,
+  "name": "Cathedral surf",
+  "family": "Optics",
+  "mood": "Awe",
+  "camera": "Fly through",
+  "light": "Transmitted",
+  "color": "Teal",
+  "summary": "A headland reappears in folds of luminous water as the falling crest closes around the lens."
+ },
+ {
+  "id": 108,
+  "name": "Liquid mirror harvest",
+  "family": "Surrealism",
+  "mood": "Dreamlike",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "The image in a wet floor piles up like liquid gold while the real tiles stay put."
+ },
+ {
+  "id": 109,
+  "name": "Rubbed charcoal",
+  "family": "Painting",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Chiaroscuro",
+  "color": "Neutral",
+  "summary": "A moving fist scrubs a face out of the paper a beat after the sitter ducks."
+ },
+ {
+  "id": 110,
+  "name": "Flash wall acrobatics",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Emissive",
+  "color": "Green",
+  "summary": "A bright wall holds the silhouette of a pose long after the performers have separated."
+ },
+ {
+  "id": 111,
+  "name": "Sheared velvet downhill",
+  "family": "Textile",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Clipped velvet turns silver where the moving edge combs against the nap."
+ },
+ {
+  "id": 112,
+  "name": "Swept clearance solids",
+  "family": "Science",
+  "mood": "Tense",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A stationary blue shell records the failed turn while the load finds another path through it."
+ },
+ {
+  "id": 113,
+  "name": "Bauhaus",
+  "family": "Puppetry",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "The dancer folds against the radius of a yellow wheel while a red semicircle opens and weights her shadow."
+ },
+ {
+  "id": 114,
+  "name": "Breathing mosaic skin",
+  "family": "Nature",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Underwater",
+  "color": "Teal",
+  "summary": "A whole animal changes its pattern while tiny dark pores stay pinned to the folds."
+ },
+ {
+  "id": 115,
+  "name": "Watercolour storybook animation",
+  "family": "Painting",
+  "mood": "Tender",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Pigment catches on the tooth of the paper and pools on the dark bank of each spreading wash."
+ },
+ {
+  "id": 116,
+  "name": "Palette knife swipes",
+  "family": "Painting",
+  "mood": "Kinetic",
+  "camera": "Overhead",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "The moving blade lays down thick ribbons of colour and slices an earlier one open."
+ },
+ {
+  "id": 117,
+  "name": "Barefoot varnish",
+  "family": "Materials",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A moving stripe of skylight disappears into a footprint and catches on the uneven meniscus."
+ },
+ {
+  "id": 118,
+  "name": "Two-faced spangle cloth",
+  "family": "Textile",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Pink",
+  "summary": "A running animal appears in the ivory backs of thousands of rocking sequins."
+ },
+ {
+  "id": 119,
+  "name": "Chronophotographic ranks",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Blue",
+  "summary": "Sunlit casts hold each stride at its original spot, opening a clear stretch of air for the jumper."
+ },
+ {
+  "id": 120,
+  "name": "De Stijl",
+  "family": "Architecture",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Red",
+  "summary": "A colour plane becomes the floor under four paws as the black lines keep running through the open corner."
+ },
+ {
+  "id": 121,
+  "name": "Transmitted venation",
+  "family": "Nature",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Transmitted",
+  "color": "Green",
+  "summary": "Related ribs and cell walls pass the same light through a leaf and its living double."
+ },
+ {
+  "id": 122,
+  "name": "Mixed frame rate action",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "Held shoulders break against smooth running gear until both bodies spring into full motion at the tightest clearance."
+ },
+ {
+  "id": 123,
+  "name": "Clocked colour proofs",
+  "family": "Print",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Transmitted",
+  "color": "Blue",
+  "summary": "Six cobalt impressions stack into dense ink when the scarlet traveller pauses."
+ },
+ {
+  "id": 124,
+  "name": "Steam graffiti",
+  "family": "Atmosphere",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "The face moves inside the glass while a secret drawing in the mist stays put."
+ },
+ {
+  "id": 125,
+  "name": "Stuffed trapunto theatre",
+  "family": "Textile",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "Puffs share a single cover, so a dent in one can erupt as the next pocket."
+ },
+ {
+  "id": 126,
+  "name": "Time as altitude",
+  "family": "Science",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "Two blade marks climb through the roof of their duet, preserving the narrow instant of contact."
+ },
+ {
+  "id": 127,
+  "name": "Constructivism",
+  "family": "Print",
+  "mood": "Kinetic",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Red",
+  "summary": "A black letter seats between red girders while grainy silver figures haul on the diagonals."
+ },
+ {
+  "id": 128,
+  "name": "Amber flight membranes",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Follow",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "Thin patches flare amber between the dark folds as the animal opens into a glider."
+ },
+ {
+  "id": 129,
+  "name": "Object animation",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "The silverware keeps its ordinary shapes as one pair of teaspoons learns to walk."
+ },
+ {
+  "id": 130,
+  "name": "Wet dragged portrait",
+  "family": "Painting",
+  "mood": "Dreamlike",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Red",
+  "summary": "The fast brush of hair pulls a slowly recovering kink into the painted room."
+ },
+ {
+  "id": 131,
+  "name": "Laundry negative",
+  "family": "Print",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "A sharp rust impression stays in the weave while the raised outline beneath it slides away."
+ },
+ {
+  "id": 132,
+  "name": "Laddered silk stockings",
+  "family": "Textile",
+  "mood": "Mischievous",
+  "camera": "Tilt",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "The knit opens one row at a time, leaving wavering threads stretched across a striped lining."
+ },
+ {
+  "id": 133,
+  "name": "Strip camera sculpture",
+  "family": "Science",
+  "mood": "Kinetic",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "The slit draws a solid record of speed that keeps moving after the wheel stops."
+ },
+ {
+  "id": 134,
+  "name": "Swiss International Typographic Style",
+  "family": "Graphics",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Neutral",
+  "summary": "The train emerges through a counter and finishes a red rule in an asymmetric grid of black figures."
+ },
+ {
+  "id": 135,
+  "name": "The comb of winter",
+  "family": "Textile",
+  "mood": "Tender",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "Pale loops stretch against straight dark locks and inherit the recoil of a second moving surface."
+ },
+ {
+  "id": 136,
+  "name": "Cel shading",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Pull back",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "Moving window light cuts the rigid visor into three tones while a white glint travels along the wrist guard."
+ },
+ {
+  "id": 137,
+  "name": "Hinged profile portrait",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "A cool frontal gaze and a warm profile meet at one suspicious eye."
+ },
+ {
+  "id": 138,
+  "name": "Tin concertina",
+  "family": "Materials",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Alternating bands of reflected sky and soil break into crooked glints as the shell crushes from the top."
+ },
+ {
+  "id": 139,
+  "name": "Sand roller casting",
+  "family": "Sculpture",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "One profile sweeps into the wood and out of the sand as a fully rounded figure."
+ },
+ {
+  "id": 140,
+  "name": "Side-scan acoustic shadows",
+  "family": "Science",
+  "mood": "Eerie",
+  "camera": "Orbit",
+  "light": "False colour",
+  "color": "Orange",
+  "summary": "Gold echoes skim a black seabed and a second scan dismantles the long shadow of a tiny object."
+ },
+ {
+  "id": 141,
+  "name": "Flexographic air pillows",
+  "family": "Print",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "A halftone grin becomes a working seam, pulling the printed teeth apart as pressure builds."
+ },
+ {
+  "id": 142,
+  "name": "Diamond dust sundog",
+  "family": "Atmosphere",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Blue",
+  "summary": "An arc with a red inner edge catches fire only where suspended ice passes through the right line of sight."
+ },
+ {
+  "id": 143,
+  "name": "Vertical surf",
+  "family": "Surrealism",
+  "mood": "Playful",
+  "camera": "Pan",
+  "light": "Daylight",
+  "color": "Red",
+  "summary": "A jet stays attached to the rising trunk, pinches into beads and falls into the vertical sea as gravity turns."
+ },
+ {
+  "id": 144,
+  "name": "Radial street painting",
+  "family": "Painting",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "An entire street rolls beneath the front wheel while the shopfronts open like a fan."
+ },
+ {
+  "id": 145,
+  "name": "Balloon cathedral",
+  "family": "Textile",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "Slack stripes deepen where folds overlap, then separate into luminous vaults as the air takes the load."
+ },
+ {
+  "id": 146,
+  "name": "Clay cane portraiture",
+  "family": "Materials",
+  "mood": "Mischievous",
+  "camera": "Tilt",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "A seemingly plain block breaks into two matching portraits as the cut opens."
+ },
+ {
+  "id": 147,
+  "name": "Confocal terraces",
+  "family": "Science",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "False colour",
+  "color": "Violet",
+  "summary": "A slanted luminous section finds the inside of objects first and leaves thin fluorescent contours over their moving surfaces."
+ },
+ {
+  "id": 148,
+  "name": "Vacuum-formed theatre",
+  "family": "Materials",
+  "mood": "Mischievous",
+  "camera": "Follow",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "A bright streak runs around the exact outline of a trapped toy and snaps backwards when the mould inverts."
+ },
+ {
+  "id": 149,
+  "name": "Brocken spectre",
+  "family": "Atmosphere",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Blue",
+  "summary": "A second animal moves through a coloured glory cast on the cloud beyond the cliff."
+ },
+ {
+  "id": 150,
+  "name": "Reversed suspension",
+  "family": "Surrealism",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "A single strand sags towards two different floors before it pulls the diners into a kiss."
+ },
+ {
+  "id": 151,
+  "name": "Reverse perspective supper",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Red table edges open into the distance and a bowl grows large enough to feed a giant."
+ },
+ {
+  "id": 152,
+  "name": "Breakaway paper",
+  "family": "Paper",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A tightening shadow turns into two fists, then the printed centre goes away with the intruder."
+ },
+ {
+  "id": 153,
+  "name": "Lost-wax bronze and refractory plaster",
+  "family": "Sculpture",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Firelight",
+  "color": "Orange",
+  "summary": "A chalk casing breaks into fluted cups whose grooves match the newly exposed bronze."
+ },
+ {
+  "id": 154,
+  "name": "Spectral baggage radiography",
+  "family": "Science",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "Blue hardware stays visible through layers of translucent orange fabric, even while the case and its contents slide apart."
+ },
+ {
+  "id": 155,
+  "name": "Tear strip illustration",
+  "family": "Print",
+  "mood": "Kinetic",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Two fist prints reverse direction as their ribbon folds back and live gloves take over the gesture."
+ },
+ {
+  "id": 156,
+  "name": "Lightning inside the shelf",
+  "family": "Atmosphere",
+  "mood": "Tense",
+  "camera": "Locked",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "A dark lip of cloud rolls in front of a succession of electric blue chambers."
+ },
+ {
+  "id": 157,
+  "name": "Gravity around corners",
+  "family": "Surrealism",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A runaway piano stays planted on both wheelsets as the entire pavement curves skyward."
+ },
+ {
+  "id": 158,
+  "name": "Shattered still life",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Pan",
+  "light": "Reflected",
+  "color": "Teal",
+  "summary": "Six elevations fracture a single table while a tumbling cork carries the eye across each break."
+ },
+ {
+  "id": 159,
+  "name": "Awnings after rain",
+  "family": "Nature",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A patch of reflected sky slips across striped canvas, curls off the edge and crushes the brim of a straw hat."
+ },
+ {
+  "id": 160,
+  "name": "Elastic mould over plaster",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A soft jacket turns inside out and carries away the expression of its rigid original."
+ },
+ {
+  "id": 161,
+  "name": "Ultrasonic pulse echoes",
+  "family": "Science",
+  "mood": "Tense",
+  "camera": "Orbit",
+  "light": "False colour",
+  "color": "Blue",
+  "summary": "A branching silver echo eats a black gap into the bright return from the bottom of a loaded beam."
+ },
+ {
+  "id": 162,
+  "name": "Confectionery in register",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "A printed diagonal and eight sticks of candy share a pattern until gravity sorts the paper from the sugar."
+ },
+ {
+  "id": 163,
+  "name": "Sunlight through moving lace",
+  "family": "Atmosphere",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Bands of gold cross the valley floor and catch the same ripples that shimmer beneath the illuminated dust."
+ },
+ {
+  "id": 164,
+  "name": "Faceted gravity wells",
+  "family": "Surrealism",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Violet",
+  "summary": "A falling stream divides into three local falls and makes little screes on the undersides of crystals."
+ },
+ {
+  "id": 165,
+  "name": "Watercolour backruns",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Clear blooms race up the cloth and pool blue pigment around their irregular margins."
+ },
+ {
+  "id": 166,
+  "name": "Corner shop hemisphere",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A whole shop bends into one oval so a gesture at the far edge can save the day."
+ },
+ {
+  "id": 167,
+  "name": "Replacement faces in powder paint",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Powdery cheek inserts change independently. One side of the face tries a smile several frames before the other joins in."
+ },
+ {
+  "id": 168,
+  "name": "Frustrated reflection",
+  "family": "Optics",
+  "mood": "Tense",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Teal",
+  "summary": "A fan of brilliant ribs goes dark one contact at a time, leaving the lifted pads fully visible."
+ },
+ {
+  "id": 169,
+  "name": "Art Nouveau",
+  "family": "Architecture",
+  "mood": "Dreamlike",
+  "camera": "Orbit",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "An iron whiplash rolls back on itself and opens a shell of luminous glass over the passenger."
+ },
+ {
+  "id": 170,
+  "name": "Load-bearing silhouettes",
+  "family": "Nature",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Transmitted",
+  "color": "Gold",
+  "summary": "One procession bows beneath another, with both ranks visible as shadows through their cargo."
+ },
+ {
+  "id": 171,
+  "name": "Needle-eye landscapes",
+  "family": "Optics",
+  "mood": "Dreamlike",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "The eye of a rising needle opens into a shop where the shoreline fits between two hands."
+ },
+ {
+  "id": 172,
+  "name": "Lifted aquatint",
+  "family": "Print",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Overcast",
+  "color": "Orange",
+  "summary": "A rolling shiver strips connected islands of colour out of a finely pitted coat."
+ },
+ {
+  "id": 173,
+  "name": "Barbershop silver",
+  "family": "Optics",
+  "mood": "Eerie",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A warm face seen through missing silver and a cold face in the reflection appear to look straight at one another."
+ },
+ {
+  "id": 174,
+  "name": "Rod theatre in carved blackwood",
+  "family": "Puppetry",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "Each blade pulls a brass rod and every carved plane catches the light at a different instant."
+ },
+ {
+  "id": 175,
+  "name": "Carbon transfer relief",
+  "family": "Print",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A single impact leaves a sequence of increasingly fragile impressions for the camera to compare."
+ },
+ {
+  "id": 176,
+  "name": "Art Deco",
+  "family": "Architecture",
+  "mood": "Awe",
+  "camera": "Pull back",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "An ascending terraced skyline splits into radial brass ranks that reach just as far down through black lacquer."
+ },
+ {
+  "id": 177,
+  "name": "Pulsed woodland illumination",
+  "family": "Atmosphere",
+  "mood": "Dreamlike",
+  "camera": "Pull back",
+  "light": "Emissive",
+  "color": "Gold",
+  "summary": "A distant answer becomes visible in the shapes it illuminates, from ribbed bark to broken reflections."
+ },
+ {
+  "id": 178,
+  "name": "Rooftop scale breach",
+  "family": "Surrealism",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A scoop of pool water keeps its swimmers and carries them straight through a ceiling that becomes a table."
+ },
+ {
+  "id": 179,
+  "name": "Combed floating ink",
+  "family": "Painting",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Reflected",
+  "color": "Red",
+  "summary": "An offset return stroke forks each ring of floating colour into a feathered chevron."
+ },
+ {
+  "id": 180,
+  "name": "Bass bell street",
+  "family": "Optics",
+  "mood": "Kinetic",
+  "camera": "Pull back",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A drummer marches down one unbroken strip of brass before stepping into view beside the horn."
+ },
+ {
+  "id": 181,
+  "name": "Handsewn glove grotesques",
+  "family": "Puppetry",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "A cloth mouth concertinas into its own cheeks and pulls the cuff taut behind it."
+ },
+ {
+  "id": 182,
+  "name": "Heat retained in stone",
+  "family": "Science",
+  "mood": "Awe",
+  "camera": "Overhead",
+  "light": "False colour",
+  "color": "Blue",
+  "summary": "A wet cloth opens a cool channel through the hot print, leaving glowing edges on either side."
+ },
+ {
+  "id": 183,
+  "name": "Mid-century modernism",
+  "family": "Sculpture",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A turquoise shell rolls beneath a long dog and a school of tapered wooden shapes swings out of reach."
+ },
+ {
+  "id": 184,
+  "name": "A shield of turning bees",
+  "family": "Nature",
+  "mood": "Tense",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The same crowd changes from bronze stripes to a dark raised crescent as the sign of alarm passes."
+ },
+ {
+  "id": 185,
+  "name": "Weather through a pocket",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Overcast",
+  "color": "Gold",
+  "summary": "A storm shrinks to the width of a stitch and swells back out above a windmill inside the coat."
+ },
+ {
+  "id": 186,
+  "name": "Spirits in wet lacquer",
+  "family": "Painting",
+  "mood": "Dreamlike",
+  "camera": "Tilt",
+  "light": "Night",
+  "color": "Pink",
+  "summary": "A violet splash breaks into opalescent windows as clear solvent corrals the colour into narrow borders."
+ },
+ {
+  "id": 187,
+  "name": "City on a sling",
+  "family": "Architecture",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "The horizon twists between four moving points and straightens as the last corner seats."
+ },
+ {
+  "id": 188,
+  "name": "Gravity string ballet",
+  "family": "Puppetry",
+  "mood": "Tender",
+  "camera": "Follow",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "One straight thread reveals which wrist is bearing the weight while the other strings open into loose curves."
+ },
+ {
+  "id": 189,
+  "name": "Contact print under suction",
+  "family": "Materials",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Milky pockets move independently of a gilded relief, leaving crisp chased lines wherever the film touches."
+ },
+ {
+  "id": 190,
+  "name": "Brutalism",
+  "family": "Architecture",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Neutral",
+  "summary": "One red figure measures the full weight of the staggered slabs as the near soffit swallows the dive."
+ },
+ {
+  "id": 191,
+  "name": "Low tide semaphore",
+  "family": "Nature",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A field of slim coral edges opens into ivory fans and repeats in the channels between mud banks."
+ },
+ {
+  "id": 192,
+  "name": "Threshold miniatures",
+  "family": "Surrealism",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "An entire hillside slides beneath a door, small enough for a shepherd to use his crook as a chin scratcher."
+ },
+ {
+  "id": 193,
+  "name": "Three chalks on grey",
+  "family": "Painting",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Sanguine builds the muscle, compressed black holds the loaded joint and white chalk catches each raised knuckle."
+ },
+ {
+  "id": 194,
+  "name": "Slit finish",
+  "family": "Cinematography",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Red",
+  "summary": "The runners enter a horizontal record of time, which stretches the planted feet and separates a hand from a winning torso."
+ },
+ {
+  "id": 195,
+  "name": "Steam-bent café furniture",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "The coiled chair frame stretches into a tug and springs across the floor in three diminishing hops."
+ },
+ {
+  "id": 196,
+  "name": "Catchment casting",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "Blue water traces each laminated hillside before finding the single pass into a dry valley."
+ },
+ {
+  "id": 197,
+  "name": "Variable width race numerals",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "A racing numeral takes the rider’s effort into its strokes, swelling and pitching forward with every twist."
+ },
+ {
+  "id": 198,
+  "name": "A hanging slab of blue snow",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "A white slope tears open in stages and leaves turquoise layers suspended above the rubble."
+ },
+ {
+  "id": 199,
+  "name": "Migratory camouflage",
+  "family": "Surrealism",
+  "mood": "Mischievous",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Black stripes peel from a passing flank and wind themselves around two trees while the pale undercoat keeps walking."
+ },
+ {
+  "id": 200,
+  "name": "Burnished graphite",
+  "family": "Materials",
+  "mood": "Tense",
+  "camera": "Orbit",
+  "light": "Reflected",
+  "color": "Neutral",
+  "summary": "A dark drawing flashes silver as the eye crosses the direction of the rubbed lead."
+ },
+ {
+  "id": 201,
+  "name": "Ring flash rodeo",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Night",
+  "color": "Orange",
+  "summary": "A curved chain of brim silhouettes makes the spin visible along the throw."
+ },
+ {
+  "id": 202,
+  "name": "Kerf-cut plywood concertina",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "A running wave fans the saw cuts apart on one side of a wooden puppet and presses them shut on the other."
+ },
+ {
+  "id": 203,
+  "name": "Travel-time terrain",
+  "family": "Graphics",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "A closed crossing raises the far district on copper folds and a shorter route lowers it again."
+ },
+ {
+  "id": 204,
+  "name": "Ribbon ligatures",
+  "family": "Textile",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "A strip of satin writes its thick strokes face on and its hairlines edge on."
+ },
+ {
+  "id": 205,
+  "name": "Black sand handwriting",
+  "family": "Nature",
+  "mood": "Elegant",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Dark grains stay behind in branching strokes while a pale rolling front works its way around buried rock."
+ },
+ {
+  "id": 206,
+  "name": "Gravity-stripped pattern",
+  "family": "Textile",
+  "mood": "Mischievous",
+  "camera": "Tilt",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "A tailored pattern suddenly gains thickness, falls away and leaves a plain ivory suit underneath."
+ },
+ {
+  "id": 207,
+  "name": "Silverpoint on rose ground",
+  "family": "Painting",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "Silver lines deepen into shadow by circling a form again and again on a pale pink ground."
+ },
+ {
+  "id": 208,
+  "name": "Torch calligraphy",
+  "family": "Optics",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "Each glowing tube writes a broad orange stroke whose fine parallel lines follow the angling wrist."
+ },
+ {
+  "id": 209,
+  "name": "Greenwood ribbon carving",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "The same growth bands run through the cheek and its shaving as the curl unwinds into a taut strap and snaps back."
+ },
+ {
+  "id": 210,
+  "name": "Contours of sunlight",
+  "family": "Architecture",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "Terraces of blue and amber on the stone show where a building will cost the square its winter light."
+ },
+ {
+  "id": 211,
+  "name": "Fluted slab serifs",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Overhead",
+  "light": "Overcast",
+  "color": "Teal",
+  "summary": "The walls of a waterslide draw a lowercase g, with its ear catching rain and its foot curling into a jump."
+ },
+ {
+  "id": 212,
+  "name": "A glacier turns turtle",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Follow",
+  "light": "Transmitted",
+  "color": "Blue",
+  "summary": "A chalky spire dives beneath the waves and a luminous keel rises in its place, shedding water from each hollow."
+ },
+ {
+  "id": 213,
+  "name": "Spun aerial perspective",
+  "family": "Atmosphere",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Blue distance gathers as thread on a foreground spool while a hidden city comes into focus behind the moving comb."
+ },
+ {
+  "id": 214,
+  "name": "Chisel charcoal",
+  "family": "Painting",
+  "mood": "Awe",
+  "camera": "Tilt",
+  "light": "Backlit",
+  "color": "Neutral",
+  "summary": "A compressed square edge and a powdery tail give each dark plane the weight of a dragged charcoal stick."
+ },
+ {
+  "id": 215,
+  "name": "Whip blades",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A single pass of the shutter records two reversals in one rigid length of steel."
+ },
+ {
+  "id": 216,
+  "name": "Split bamboo thunder",
+  "family": "Nature",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Gold",
+  "summary": "Two curling rims carry a dancer’s weight while the split runs down a hollow stem and stops at a swollen joint."
+ },
+ {
+  "id": 217,
+  "name": "Unfolded fault atlas",
+  "family": "Science",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "An entire canyon opens on its survey marks and a blue seam in the cut face turns into running water."
+ },
+ {
+  "id": 218,
+  "name": "Monoline punctuation rigging",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A constant steel section traces the curve of the question mark and a real load supplies its dot."
+ },
+ {
+  "id": 219,
+  "name": "The red bank peels",
+  "family": "Nature",
+  "mood": "Tense",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "One bronze shoot traces the fall of a clay bank as the rim tears from left to right and a web of roots catches it twice."
+ },
+ {
+  "id": 220,
+  "name": "Stolen depth",
+  "family": "Textile",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "A loop of cord runs between two coats. Every ridge stripped from the broad chest pads the smaller waist."
+ },
+ {
+  "id": 221,
+  "name": "Swell cut engraving",
+  "family": "Print",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "Spindle cuts swell across rounded cheeks and gather into dark crossed stops beneath the lips."
+ },
+ {
+  "id": 222,
+  "name": "Scarifier sunrise",
+  "family": "Materials",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A stripe vanishes under a toothed drum and climbs the conveyor as a stripe of individual broken faces."
+ },
+ {
+  "id": 223,
+  "name": "Eccentric wheel throwing",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Soft window reflections break into bright stair steps around the grooves left by a moving pad."
+ },
+ {
+  "id": 224,
+  "name": "Following cutaway",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "A striped cut edge follows the obstruction through every rib of a moving machine."
+ },
+ {
+  "id": 225,
+  "name": "Arts and Crafts",
+  "family": "Sculpture",
+  "mood": "Tender",
+  "camera": "Fly through",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A repeating oak ornament breaks rank. Sunlight slips through the hole that its carved bird leaves behind."
+ },
+ {
+  "id": 226,
+  "name": "Tendril springs",
+  "family": "Nature",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Backlit",
+  "color": "Green",
+  "summary": "A hook gains purchase and two opposing spirals turn a long strand into a short load-bearing spring."
+ },
+ {
+  "id": 227,
+  "name": "Handcrafted low poly animation",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Firelight",
+  "color": "Red",
+  "summary": "Long reflections jump between broad silver planes while tiny angular knuckles keep a firm grip on the handle."
+ },
+ {
+  "id": 228,
+  "name": "Drypoint burr",
+  "family": "Print",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Soft black ink gathers on one side of a hairline scratch and gives the turning fur its velvet edge."
+ },
+ {
+  "id": 229,
+  "name": "Rolling copper",
+  "family": "Materials",
+  "mood": "Kinetic",
+  "camera": "Orbit",
+  "light": "Reflected",
+  "color": "Red",
+  "summary": "One straight strip light folds into several travelling pleats as a rough slab stretches into a thin ribbon."
+ },
+ {
+  "id": 230,
+  "name": "Sgraffito in the round",
+  "family": "Sculpture",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A bright cut runs between two ragged banks of the darker skin it has displaced."
+ },
+ {
+  "id": 231,
+  "name": "Exploded axial drawing",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Components separate like a parts catalogue while the enlarged cam pair continues turning under load."
+ },
+ {
+  "id": 232,
+  "name": "Vienna Secession",
+  "family": "Sculpture",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "Curving branches carry the clock’s checks into the air. A border of black and white squares closes around an openwork laurel canopy."
+ },
+ {
+  "id": 233,
+  "name": "Piano of shadows",
+  "family": "Nature",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Green",
+  "summary": "Paired blades fold towards a tiny figure until their dark stripes meet across its face."
+ },
+ {
+  "id": 234,
+  "name": "Voxel art animation",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "Road, tyre, pigeon and chimney share the same square measure, even as separate parts rotate."
+ },
+ {
+  "id": 235,
+  "name": "Open bite etching",
+  "family": "Print",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "A pale wipe opens the centre of each acid bite and leaves broken banks of blue ink round its edges."
+ },
+ {
+  "id": 236,
+  "name": "Bottling foam",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Transmitted",
+  "color": "Green",
+  "summary": "Foam breaks into moving clumps on a rising amber jet that stays attached to two moving mouths."
+ },
+ {
+  "id": 237,
+  "name": "Coil-built stairwell",
+  "family": "Sculpture",
+  "mood": "Awe",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Each turn leaves a rounded lip hanging above a crease that darkens with depth."
+ },
+ {
+  "id": 238,
+  "name": "Ghost casing and solid air",
+  "family": "Science",
+  "mood": "Mischievous",
+  "camera": "Tilt",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "The mechanism is nearly transparent while its invisible working fluid has a pleated silhouette."
+ },
+ {
+  "id": 239,
+  "name": "Psychedelic poster",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Fly through",
+  "light": "Studio",
+  "color": "Violet",
+  "summary": "A rolling breath turns the brasswork into swollen orange lettering. Every purple gap becomes a second contour."
+ },
+ {
+  "id": 240,
+  "name": "Bamboo shedding its armour",
+  "family": "Nature",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A stack of pointed wrappers springs open in succession, separating a glossy growing core from its dry curled skin."
+ },
+ {
+  "id": 241,
+  "name": "Miniature diorama animation",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Change focus",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "Focus runs from a chipped battlement to the sewn bear and stops at an exposed wire root."
+ },
+ {
+  "id": 242,
+  "name": "Roulette engraving",
+  "family": "Print",
+  "mood": "Kinetic",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Rows of punched diamonds curve around the rails and open into broader tracks under the swinging car."
+ },
+ {
+  "id": 243,
+  "name": "Concrete tide",
+  "family": "Materials",
+  "mood": "Tense",
+  "camera": "Tilt",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Ropes of wet mortar draw out of the tread, then a shallow reflection preserves the last trace of the print."
+ },
+ {
+  "id": 244,
+  "name": "Combed slipware breakers",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A comb pulls stripes into feathered points that stay attached as the wet surface rolls past vertical."
+ },
+ {
+  "id": 245,
+  "name": "Inside-out pipe drawing",
+  "family": "Science",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "The wall peels into a floor, carrying its pits, lamps and raised weld with it."
+ },
+ {
+  "id": 246,
+  "name": "Memphis design",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "An improbable stack of lilac steel, stripes and printed laminate visibly regains its balance under the weight of a fruit."
+ },
+ {
+  "id": 247,
+  "name": "Water in a desert rosette",
+  "family": "Nature",
+  "mood": "Playful",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The first hint of green travels out from the flooded centre as hundreds of nested curls turn inside out."
+ },
+ {
+  "id": 248,
+  "name": "Hand-painted 3D animation",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Chiaroscuro",
+  "color": "Red",
+  "summary": "Broad strokes bend around each cheek and sleeve, breaking into separate bristles on the feathers."
+ },
+ {
+  "id": 249,
+  "name": "Impressionism",
+  "family": "Painting",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "A butter-yellow shaft crosses lilac shadows and the same turning skirt breaks into horizontal touches underfoot."
+ },
+ {
+  "id": 250,
+  "name": "Film noir",
+  "family": "Cinematography",
+  "mood": "Tense",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Neutral",
+  "summary": "Bars of white rake the stairs and the lovers disappear from the beam a moment before a uniform passes."
+ },
+ {
+  "id": 251,
+  "name": "Bobbin lace ballroom",
+  "family": "Textile",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Two ivory threads repeatedly trade highlights while the air between them opens into a floral window."
+ },
+ {
+  "id": 252,
+  "name": "Crush-cell section",
+  "family": "Science",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "A polished edge on every fold makes a moving front of crushed cells legible beside an almost still passenger."
+ },
+ {
+  "id": 253,
+  "name": "Zebra reflection studio",
+  "family": "Optics",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "The car moves through a fixed ladder of light. White bands travel over the bodywork until the air brake lifts a whole rung away."
+ },
+ {
+  "id": 254,
+  "name": "A lake on one eyelid",
+  "family": "Optics",
+  "mood": "Tense",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Gold",
+  "summary": "The trees remain outside the eye while a milky membrane overtakes the pupil from within."
+ },
+ {
+  "id": 255,
+  "name": "Box-shaped pressure waves",
+  "family": "Optics",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A tunnel of warped sunlight sends the canopies flying one bay at a time."
+ },
+ {
+  "id": 256,
+  "name": "Pointillism",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "The afternoon sun leaves a face one orange touch at a time."
+ },
+ {
+  "id": 257,
+  "name": "Golden Age Hollywood musical",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A soloist starts a wave of opening books and a crane turns the chorus into two scrolls of ivory."
+ },
+ {
+  "id": 258,
+  "name": "Knotted rope architecture",
+  "family": "Textile",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A loaded canopy buckles row by row, with heavy knots marking where one hanging span gives way to the next."
+ },
+ {
+  "id": 259,
+  "name": "Granular force chains",
+  "family": "Science",
+  "mood": "Tense",
+  "camera": "Push in",
+  "light": "False colour",
+  "color": "Orange",
+  "summary": "Hot struts grow between the neighbouring grains that actually carry the load, then die as those contacts part."
+ },
+ {
+  "id": 260,
+  "name": "Split chevron camouflage",
+  "family": "Graphics",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "An orange chevron disguises two vans as one wide truck. Only the right van keeps the point when they part."
+ },
+ {
+  "id": 261,
+  "name": "Two drums at dusk",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "Two membranes turn the sunset amber with branching red capillaries at the rims."
+ },
+ {
+  "id": 262,
+  "name": "Harmonic brickwork",
+  "family": "Architecture",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Gold",
+  "summary": "Tapering brick chimneys curl into different notes while their mortar gaps fan open."
+ },
+ {
+  "id": 263,
+  "name": "Post-Impressionism",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Oil rises into spirals behind the horizon and shorter hooks that turn with the hound’s head."
+ },
+ {
+  "id": 264,
+  "name": "Three-strip Technicolor",
+  "family": "Cinematography",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "A yellow uniform stays still against moving fields of blue while a new primary colour bursts out from inside the cloth."
+ },
+ {
+  "id": 265,
+  "name": "Weighted round braid",
+  "family": "Textile",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Blue",
+  "summary": "Opposing spindles trade places at a tiny brass ring and leave a strand thick enough to take a dancer’s weight."
+ },
+ {
+  "id": 266,
+  "name": "Strain grid in gel",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Transmitted",
+  "color": "Red",
+  "summary": "Bevelled checks visible through a rosy skin reveal different strains at the surface and in the core."
+ },
+ {
+  "id": 267,
+  "name": "Streamlining by light pipe",
+  "family": "Optics",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "A luminous contour follows the moving suspension and breaks into two broad hooks as the machine rights itself."
+ },
+ {
+  "id": 268,
+  "name": "A moustache on the seabed",
+  "family": "Nature",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Underwater",
+  "color": "Teal",
+  "summary": "Individual ivory hairs turn into two dark folds as they wrap around the shell."
+ },
+ {
+  "id": 269,
+  "name": "Standing-wave parquet",
+  "family": "Surrealism",
+  "mood": "Tender",
+  "camera": "Orbit",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "A gilt border buckles into mountains and still reads as one continuous band of inlay."
+ },
+ {
+  "id": 270,
+  "name": "Fauvism",
+  "family": "Painting",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "Vermilion and ultramarine clash at the wake, then the reflected arches turn into hooks cut apart by unpainted ground."
+ },
+ {
+  "id": 271,
+  "name": "Tilt-shift miniatures",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Focus runs through the tyres and fruit while the awnings ahead and behind turn to soft candy stripes."
+ },
+ {
+  "id": 272,
+  "name": "Bugle bead rain",
+  "family": "Materials",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "Changing the angle of a hollow bead turns a bright blue dash into a ring with a dark centre."
+ },
+ {
+  "id": 273,
+  "name": "Laminated failure",
+  "family": "Materials",
+  "mood": "Tense",
+  "camera": "Pull back",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "Dark varnish parts to expose a pale advancing wedge of grain, hanging strands and torn veneer."
+ },
+ {
+  "id": 274,
+  "name": "Drafting tape coachwork",
+  "family": "Sculpture",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "The line that defined the silhouette becomes a black spiral inside the discarded clay."
+ },
+ {
+  "id": 275,
+  "name": "Inches of moonlight",
+  "family": "Nature",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "The same ivory marks that flicker among folded quills resolve into sweeping arcs when the animal bristles."
+ },
+ {
+  "id": 276,
+  "name": "Frost at the nodes",
+  "family": "Science",
+  "mood": "Dreamlike",
+  "camera": "Pull back",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "An invisible note becomes a pair of hanging crystal shelves, complete with sixfold branches."
+ },
+ {
+  "id": 277,
+  "name": "Monotype ghost pull",
+  "family": "Print",
+  "mood": "Tender",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "A pale second impression holds the closed eye while the living animal wakes and turns to look."
+ },
+ {
+  "id": 278,
+  "name": "Chiaroscuro cinematography",
+  "family": "Cinematography",
+  "mood": "Tender",
+  "camera": "Orbit",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "The nose splits a bright mask from a dark cheek while a fingertip casts the first sign of its arrival."
+ },
+ {
+  "id": 279,
+  "name": "Japanese origami",
+  "family": "Paper",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Red",
+  "summary": "A field of triangular points changes its silhouette as one connected sheet buckles under a passing load."
+ },
+ {
+  "id": 280,
+  "name": "Zebra deflectometry",
+  "family": "Optics",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "Stationary inspection stripes buckle in the reflection as the metal springs through its original shape and straightens."
+ },
+ {
+  "id": 281,
+  "name": "Magnetic flip signs",
+  "family": "Graphics",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "A misplaced direction survives the first clattering wave and disappears only when the frame shakes."
+ },
+ {
+  "id": 282,
+  "name": "Hair ice on black alder",
+  "family": "Nature",
+  "mood": "Quiet",
+  "camera": "Pull back",
+  "light": "Backlit",
+  "color": "Blue",
+  "summary": "Hundreds of lit curves merge into a white lock that separates into individual threads at its tips."
+ },
+ {
+  "id": 283,
+  "name": "Travelling seasons",
+  "family": "Surrealism",
+  "mood": "Tender",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A sliver of summer travels with the carriage while winter stands still on either side."
+ },
+ {
+  "id": 284,
+  "name": "Blind embossed white",
+  "family": "Print",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "The paper takes two sharp impressions from the same pads that reached up for the fly."
+ },
+ {
+  "id": 285,
+  "name": "Hyperreal macro photography",
+  "family": "Cinematography",
+  "mood": "Quiet",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A single contact reveals the scale of the materials when the wire springs away and skin remembers the pressure."
+ },
+ {
+  "id": 286,
+  "name": "Mexican papel picado",
+  "family": "Paper",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Red",
+  "summary": "The lace travelling over the peel matches the punched silhouettes of the fluttering tissue."
+ },
+ {
+  "id": 287,
+  "name": "Air-gap interference",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Tilt",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "The slightest shift between two clear surfaces pulls a sequence of spectral rings out of round."
+ },
+ {
+  "id": 288,
+  "name": "Vacuum fluorescent dashboard",
+  "family": "Optics",
+  "mood": "Tense",
+  "camera": "Pull back",
+  "light": "Emissive",
+  "color": "Teal",
+  "summary": "Fixed segments glow in sequence under a moving reflection while the paper outside catches the last gust."
+ },
+ {
+  "id": 289,
+  "name": "Travertine spillways",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "A shelf grows into the old spillway and a chain of white basins turns blue downhill."
+ },
+ {
+  "id": 290,
+  "name": "Local slow motion",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A short airborne gesture stays alive while another body completes a much longer journey beneath it."
+ },
+ {
+  "id": 291,
+  "name": "Bridged stencil print",
+  "family": "Print",
+  "mood": "Kinetic",
+  "camera": "Overhead",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "Unprinted cuts turn corners and link the fingertips to a ladder of ivory across the keyboard."
+ },
+ {
+  "id": 292,
+  "name": "Climbing photography",
+  "family": "Cinematography",
+  "mood": "Tense",
+  "camera": "Handheld",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The taped fingertips nearly touch the lens while the other end of the rope dwindles to a speck."
+ },
+ {
+  "id": 293,
+  "name": "Korean jogakbo",
+  "family": "Textile",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "Daylight pools in irregular scraps and deepens to a narrow dark ridge wherever two hems meet."
+ },
+ {
+  "id": 294,
+  "name": "Shadow moiré",
+  "family": "Science",
+  "mood": "Tense",
+  "camera": "Tilt",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "The view through fine wires turns a small height change into broad terraces of light."
+ },
+ {
+  "id": 295,
+  "name": "Electrophoretic luggage tags",
+  "family": "Materials",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A slow granular inversion creeps over a fold while a faster mechanical decision becomes irreversible."
+ },
+ {
+  "id": 296,
+  "name": "Hopper salt",
+  "family": "Materials",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "Hollow square steps multiply the reflected horizon into alternating warm and cool stripes."
+ },
+ {
+  "id": 297,
+  "name": "Suspended cascade",
+  "family": "Surrealism",
+  "mood": "Elegant",
+  "camera": "Track",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "The room keeps moving around a suspended cascade and the falling objects find their places as the doors return."
+ },
+ {
+  "id": 298,
+  "name": "Grease lithograph",
+  "family": "Print",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "Dark seams gather around pale pools in the wash and waxy black strokes bear down wherever the weight falls."
+ },
+ {
+  "id": 299,
+  "name": "Split-level underwater photography",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Underwater",
+  "color": "Teal",
+  "summary": "A moving waterline reveals two sizes of the same face, with the dry eye briefly smaller than its submerged twin."
+ },
+ {
+  "id": 300,
+  "name": "Chinese paper lantern making",
+  "family": "Paper",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Emissive",
+  "color": "Orange",
+  "summary": "Hoops spread apart inside pools of glowing paper and crowd back together where a soft tip folds over."
+ },
+ {
+  "id": 301,
+  "name": "Speckle interferogram",
+  "family": "Science",
+  "mood": "Tense",
+  "camera": "Push in",
+  "light": "Emissive",
+  "color": "Red",
+  "summary": "A slowly travelling fringe breaks into a tight fan of dark arcs just ahead of a tear."
+ },
+ {
+  "id": 302,
+  "name": "Edge-lit acrylic annunciators",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Emissive",
+  "color": "Red",
+  "summary": "A different edge catches amber on every floor and the selected stroke cuts through a forest of cold reflections."
+ },
+ {
+  "id": 303,
+  "name": "The icicle beneath the ice",
+  "family": "Optics",
+  "mood": "Eerie",
+  "camera": "Tilt",
+  "light": "Underwater",
+  "color": "Blue",
+  "summary": "The pale lip stays bright while the seafloor shows through an almost transparent shaft."
+ },
+ {
+  "id": 304,
+  "name": "Stratified age",
+  "family": "Materials",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "The foot still gives under pressure as fractures in the fired shoulder close and leave fine gold seams."
+ },
+ {
+  "id": 305,
+  "name": "Ukiyo-e woodblock printing",
+  "family": "Print",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Diagonal rain cuts through graded indigo water as the red canopy turns to show the black fan of ribs inside."
+ },
+ {
+  "id": 306,
+  "name": "Sliding clay",
+  "family": "Materials",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The amber spray leaves two narrow ridges and light rakes a herringbone hollow as the heel comes up."
+ },
+ {
+  "id": 307,
+  "name": "Dry stone coursing",
+  "family": "Architecture",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "A blade of daylight opens under an uneven bed and the weight passes to the next pair of stones."
+ },
+ {
+  "id": 308,
+  "name": "Projection workshop",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "Two hard coloured shadows trade places as the same solid turns between a pair of perpendicular screens."
+ },
+ {
+  "id": 309,
+  "name": "Lipstick relief",
+  "family": "Materials",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "A dark print becomes a shallow velvet cavity with a real upturned edge."
+ },
+ {
+  "id": 310,
+  "name": "Liquid armour on sea kale",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Transmitted",
+  "color": "Gold",
+  "summary": "A silver edge sweeps the leaf and returns to the air as a belt of gold."
+ },
+ {
+  "id": 311,
+  "name": "Hinged water mirrors",
+  "family": "Optics",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "The reflected horns push against the water and one edge of the pool lifts like a lid."
+ },
+ {
+  "id": 312,
+  "name": "Javanese batik",
+  "family": "Textile",
+  "mood": "Mischievous",
+  "camera": "Follow",
+  "light": "Overcast",
+  "color": "Orange",
+  "summary": "Cream spirals with dotted spurs wind round the cloth, then open into long cream forks in the splash."
+ },
+ {
+  "id": 313,
+  "name": "Arena snow",
+  "family": "Materials",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "Two blades turn and the rink mirror breaks into dark tracks fringed by pale curls of ice."
+ },
+ {
+  "id": 314,
+  "name": "Ribbed vault centring",
+  "family": "Architecture",
+  "mood": "Tense",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The fan stays up where the timber has gone, with a dark rebate marking each block taking the load."
+ },
+ {
+  "id": 315,
+  "name": "Ruled brass throat",
+  "family": "Architecture",
+  "mood": "Awe",
+  "camera": "Orbit",
+  "light": "Sunset",
+  "color": "Red",
+  "summary": "A straight scarlet member appears to trace a curved shell because every glint is a real crossing with another straight rib."
+ },
+ {
+  "id": 316,
+  "name": "Pressed powder architecture",
+  "family": "Sculpture",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A city of pressed colour disappears into the sweep and its avenues return in the lifted bristles."
+ },
+ {
+  "id": 317,
+  "name": "A web made of suns",
+  "family": "Optics",
+  "mood": "Dreamlike",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Teal",
+  "summary": "A single moving fan of golden reflections picks out the tension in nearly invisible silk."
+ },
+ {
+  "id": 318,
+  "name": "Dissenting convex mirrors",
+  "family": "Optics",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Three polished cylinders contain three increasingly disobedient versions of the same porter."
+ },
+ {
+  "id": 319,
+  "name": "Egyptian sunken relief",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "A sliver of warm stone catches the light above a deep shadow inside each turning profile."
+ },
+ {
+  "id": 320,
+  "name": "Foam quarry",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "A deep hollow closes over a gymnast before one dark block rises and gives way between two white palms."
+ },
+ {
+  "id": 321,
+  "name": "Soapstone captive links",
+  "family": "Sculpture",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Pale veins and the flat marks of a cutter survive the bend where a solid blank becomes a loose chain."
+ },
+ {
+  "id": 322,
+  "name": "Constant-width road",
+  "family": "Science",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Three triangular hubs bob in counterpoint beneath the straight, level brass line of a loaded tray."
+ },
+ {
+  "id": 323,
+  "name": "Inlaid manicure",
+  "family": "Materials",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Two curved lacquer panels become a single iridescent insect when their foiled edges touch."
+ },
+ {
+  "id": 324,
+  "name": "Virga over the badlands",
+  "family": "Atmosphere",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Red",
+  "summary": "The high curtain deepens to purple while its lowest fibres turn gold and vanish above the ridge."
+ },
+ {
+  "id": 325,
+  "name": "Tilting silver rooms",
+  "family": "Surrealism",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A cool reflected room tips up like a ramp and sends its furniture into warm lamplight."
+ },
+ {
+  "id": 326,
+  "name": "Brazilian cordel woodcut",
+  "family": "Print",
+  "mood": "Kinetic",
+  "camera": "Orbit",
+  "light": "Night",
+  "color": "Gold",
+  "summary": "A dense block of ink opens at the hip, revealing the referee between broad white gouges and the arc of a boot."
+ },
+ {
+  "id": 327,
+  "name": "Woven rebound",
+  "family": "Textile",
+  "mood": "Kinetic",
+  "camera": "Locked",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "The ceiling stays fixed as black threads rush towards the lens in two hollows beneath the landing."
+ },
+ {
+  "id": 328,
+  "name": "Terrazzo fault line",
+  "family": "Materials",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A bright chip at the edge of a polished slab turns the corner and shows a second cut through the same stone."
+ },
+ {
+  "id": 329,
+  "name": "Dissection by shadow",
+  "family": "Architecture",
+  "mood": "Elegant",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The dark space between solid tiled roofs changes from one tilted square to two smaller squares of the same combined area."
+ },
+ {
+  "id": 330,
+  "name": "Waterline fragrance",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Track",
+  "light": "Transmitted",
+  "color": "Blue",
+  "summary": "A straight boundary cuts the seal in two and the same optics scatter its colour through the rising wave."
+ },
+ {
+  "id": 331,
+  "name": "Rain writes in dust",
+  "family": "Nature",
+  "mood": "Quiet",
+  "camera": "Pull back",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "The shape of a vanished animal becomes legible in the branches of an upside down tree."
+ },
+ {
+  "id": 332,
+  "name": "Sunken mirror extensions",
+  "family": "Architecture",
+  "mood": "Dreamlike",
+  "camera": "Push in",
+  "light": "Underwater",
+  "color": "Blue",
+  "summary": "A moonlit reflection grows into a neighbourhood with its own bedtime."
+ },
+ {
+  "id": 333,
+  "name": "Renaissance",
+  "family": "Painting",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Converging arches pass the eye to two profiles modelled in the same softly joined passages of light."
+ },
+ {
+  "id": 334,
+  "name": "Hand-tinted silent comedy",
+  "family": "Cinematography",
+  "mood": "Mischievous",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "Every inverted face sings from the same silver print while red lips and green cuffs stray a fraction beyond their outlines."
+ },
+ {
+  "id": 335,
+  "name": "Islamic geometric pattern",
+  "family": "Architecture",
+  "mood": "Elegant",
+  "camera": "Fly through",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Raised crossings link ten brass bays around a sharp star of sunlight that lands intact on the floor."
+ },
+ {
+  "id": 336,
+  "name": "Wind tunnel comb",
+  "family": "Science",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Eleven parallel wisps keep their origins in view while the lower sheet rolls into a single coil."
+ },
+ {
+  "id": 337,
+  "name": "Gothic",
+  "family": "Architecture",
+  "mood": "Awe",
+  "camera": "Fly through",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "A single vertical pull ties fluted stone, the lobes of a rose and a pendulum of bronze together."
+ },
+ {
+  "id": 338,
+  "name": "Light through a molehill",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "The widening exit lights the room before the digger arrives."
+ },
+ {
+  "id": 339,
+  "name": "Pleated city distance",
+  "family": "Architecture",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "The whole streetscape contracts as its painted lines turn into straps and the car takes a shortcut over the roofs."
+ },
+ {
+  "id": 340,
+  "name": "Baroque chiaroscuro",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "One diagonal of amber holds the eyes and the caught cuff together while two ivory dice fall through it."
+ },
+ {
+  "id": 341,
+  "name": "Neon cyberpunk",
+  "family": "Cinematography",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Night",
+  "color": "Teal",
+  "summary": "Alternating pink and cyan reflections fracture across swinging vinyl before the light tightens to a line across one eye."
+ },
+ {
+  "id": 342,
+  "name": "Korean inlaid celadon",
+  "family": "Materials",
+  "mood": "Dreamlike",
+  "camera": "Follow",
+  "light": "Reflected",
+  "color": "Teal",
+  "summary": "A white figure with iron-dark details lifts out of blue-green glaze, revealing its own deeper green impression."
+ },
+ {
+  "id": 343,
+  "name": "Magnetic compass carpet",
+  "family": "Science",
+  "mood": "Playful",
+  "camera": "Overhead",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "Rigid little arrows turn a moving field into two legible whorls that suddenly become one."
+ },
+ {
+  "id": 344,
+  "name": "Streamline Moderne",
+  "family": "Architecture",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Teal",
+  "summary": "The same long curves run round a café, across a polished dome and along the ship outside."
+ },
+ {
+  "id": 345,
+  "name": "A cave hung with fishing lines",
+  "family": "Optics",
+  "mood": "Dreamlike",
+  "camera": "Pull back",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "Each bead carries a diminishing copy of the light hanging above its strand."
+ },
+ {
+  "id": 346,
+  "name": "Expanding airshaft",
+  "family": "Architecture",
+  "mood": "Awe",
+  "camera": "Overhead",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "Two nearby windows open onto a deep city shaft and a tiny domestic gesture takes on the scale of a street."
+ },
+ {
+  "id": 347,
+  "name": "Rococo",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A shell opens into an S curve that passes through a floating sheet, the raised bow and a silk cuff."
+ },
+ {
+  "id": 348,
+  "name": "Panning sports photography",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Pan",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The eye holds still as the fence sweeps past the muzzle and the track blurs beneath the feet."
+ },
+ {
+  "id": 349,
+  "name": "Vietnamese lacquer painting",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Pale fields of cracked eggshell emerge through red lacquer under a wet reflection that travels unbroken over the joins."
+ },
+ {
+  "id": 350,
+  "name": "Dye lamellae",
+  "family": "Science",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Red",
+  "summary": "Broad ribbons separate into fine translucent sheets and draw back into lines when the motion reverses."
+ },
+ {
+  "id": 351,
+  "name": "International Style glass architecture",
+  "family": "Architecture",
+  "mood": "Tender",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A thin grid holds the reflected street and the lit interior in one uninterrupted plane."
+ },
+ {
+  "id": 352,
+  "name": "Wing leather at dawn",
+  "family": "Optics",
+  "mood": "Tender",
+  "camera": "Pull back",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "Warm light passes through stretched skin but the stacked folds cast wine-red bands on one another."
+ },
+ {
+  "id": 353,
+  "name": "Knotted terrain",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Pull back",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A pullback from the snowplough reveals a valley already tied in a knot. The road, rock and firs rise together."
+ },
+ {
+  "id": 354,
+  "name": "Romanticism",
+  "family": "Painting",
+  "mood": "Awe",
+  "camera": "Pull back",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A glove becomes a fleck of red against successive depths of luminous snow and blue stone."
+ },
+ {
+  "id": 355,
+  "name": "Split-diopter suspense",
+  "family": "Cinematography",
+  "mood": "Tense",
+  "camera": "Locked",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "The distant ruby and a huge, damp ear both resolve as the passing uniform slips between two different degrees of blur."
+ },
+ {
+  "id": 356,
+  "name": "Filipino capiz shell windows",
+  "family": "Architecture",
+  "mood": "Tender",
+  "camera": "Track",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "Each square of capiz carries its own fine oyster rings and cloudy pearl sheen. A moving shadow stays legible across the shifting lattice."
+ },
+ {
+  "id": 357,
+  "name": "Oil streaks on a hull",
+  "family": "Materials",
+  "mood": "Elegant",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A bright, forked track in a wet surface makes the flow around a rising obstacle visible."
+ },
+ {
+  "id": 358,
+  "name": "High-tech architecture",
+  "family": "Architecture",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Backlit",
+  "color": "Gold",
+  "summary": "Exposed cylinders and coloured service runs show how a whole illuminated wall becomes a roof."
+ },
+ {
+  "id": 359,
+  "name": "The spiral room",
+  "family": "Cinematography",
+  "mood": "Mischievous",
+  "camera": "Locked",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "Peach light carries around the shell’s ridges while a narrow window onto the reef starts to roll."
+ },
+ {
+  "id": 360,
+  "name": "Pinched horizon",
+  "family": "Surrealism",
+  "mood": "Dreamlike",
+  "camera": "Push in",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "The weight of a quilt changes the sky and a sunset comes to rest inside its stitched flower."
+ },
+ {
+  "id": 361,
+  "name": "Cubism",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A single moustache joins the frontal eye to a profile while the keys turn through the plane of the café floor."
+ },
+ {
+  "id": 362,
+  "name": "Rotor curtain",
+  "family": "Atmosphere",
+  "mood": "Tense",
+  "camera": "Tilt",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A toroidal sand cloud swallows the aircraft but briefly leaves the nearer signal flags clear."
+ },
+ {
+  "id": 363,
+  "name": "Play-Doh stop motion",
+  "family": "Sculpture",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "A shallow dent survives a squash, turns the corner and becomes a little pocket of shadow in the new shape."
+ },
+ {
+  "id": 364,
+  "name": "Nodal sand table",
+  "family": "Science",
+  "mood": "Quiet",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Individual bright grains scatter across blue steel and collect in the quiet seams between waves."
+ },
+ {
+  "id": 365,
+  "name": "Cellular running soles",
+  "family": "Materials",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "The road shows through open diamonds until the runner’s weight shuts the gaps."
+ },
+ {
+  "id": 366,
+  "name": "A thousand little eclipses",
+  "family": "Optics",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "One eclipse becomes hundreds of small suns, wider on the path than on the animal."
+ },
+ {
+  "id": 367,
+  "name": "Hollow antlers",
+  "family": "Sculpture",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Transmitted",
+  "color": "Blue",
+  "summary": "The branching hollow left by a stag’s antlers runs ahead of him through a shelf of ice."
+ },
+ {
+  "id": 368,
+  "name": "Dada",
+  "family": "Paper",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "A tiny engraved man wraps his boss’s sleeve and a whole boot serves as a lapel beneath an enormous gear monocle."
+ },
+ {
+  "id": 369,
+  "name": "Ballroom tide",
+  "family": "Atmosphere",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "A tide of white fog rolls off the stage in time to expose a flash of scarlet under the groom’s tails."
+ },
+ {
+  "id": 370,
+  "name": "Claymation",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Tilt",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A bulge travels through a clay figure in lumps, catching the light on a newly pressed edge with every shove."
+ },
+ {
+  "id": 371,
+  "name": "String envelopes",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Emissive",
+  "color": "Orange",
+  "summary": "A bright hairline widens into a translucent spindle whose brightest edges mark the turning points."
+ },
+ {
+  "id": 372,
+  "name": "Racquet string graphics",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "A hot pink target caves in one string at a time and snaps back into rings."
+ },
+ {
+  "id": 373,
+  "name": "A hillside turns silver",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "Hundreds of pale leaf backs turn together and make the path of the wind visible."
+ },
+ {
+  "id": 374,
+  "name": "Emptiness under pressure",
+  "family": "Surrealism",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A paving pattern stretches over a growing pocket of air and curls into a stone flower."
+ },
+ {
+  "id": 375,
+  "name": "Surrealism",
+  "family": "Surrealism",
+  "mood": "Eerie",
+  "camera": "Pull back",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "An amber eye opens inside the rubbed growth rings and the wood carries those same rings away across the lake."
+ },
+ {
+  "id": 376,
+  "name": "Runway shimmer",
+  "family": "Optics",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "The wheels split into boiling strips under a driver whose cap remains sharp above the hot air."
+ },
+ {
+  "id": 377,
+  "name": "Stop-motion puppetry",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Mallets strike in little held poses while folded sleeves and feather plumes settle behind the armatures."
+ },
+ {
+  "id": 378,
+  "name": "Tuned mass section",
+  "family": "Architecture",
+  "mood": "Tense",
+  "camera": "Orbit",
+  "light": "Overcast",
+  "color": "Blue",
+  "summary": "A calm horizon exposes three different rhythms in the same tower, from the hanging weight to the crest of a wave."
+ },
+ {
+  "id": 379,
+  "name": "Segmented armour tailoring",
+  "family": "Textile",
+  "mood": "Kinetic",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "Bone white blocks fan apart to expose dark folds, swallowing a lime welt as the glove closes."
+ },
+ {
+  "id": 380,
+  "name": "The green well",
+  "family": "Optics",
+  "mood": "Quiet",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Gold",
+  "summary": "Patches of colour deepen and change hue where the sun sees more than one translucent layer."
+ },
+ {
+  "id": 381,
+  "name": "Negative tailoring",
+  "family": "Optics",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Transmitted",
+  "color": "Red",
+  "summary": "A moving pocket of air has the cut of a dinner jacket, right down to its lapels."
+ },
+ {
+  "id": 382,
+  "name": "Futurism",
+  "family": "Painting",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Rims cut gold crescents into the stands while the red rider’s knee opens and closes a fan of paint."
+ },
+ {
+  "id": 383,
+  "name": "Extraction dusk",
+  "family": "Atmosphere",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "Amber dust heaps up in six glowing ridges around a clear tunnel, framing a single turquoise eye."
+ },
+ {
+  "id": 384,
+  "name": "Replacement animation",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The eyes stay still as a sequence of whole jaw plates changes the silhouette of the head in emphatic jumps."
+ },
+ {
+  "id": 385,
+  "name": "Stroboscopic whirl",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "A gauge needle climbs as crisp stripes appear to turn slowly on a shaft that bows through resonance."
+ },
+ {
+  "id": 386,
+  "name": "Banded pole graphics",
+  "family": "Graphics",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Gold",
+  "summary": "Black and yellow rings sweep from a deep bow into a straight line as the vaulter turns upside down."
+ },
+ {
+  "id": 387,
+  "name": "The bark remembers fire",
+  "family": "Materials",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Nearly vertical coal flakes peel back against the sweep of a bright, twisting grain."
+ },
+ {
+  "id": 388,
+  "name": "Dry cavities in motion",
+  "family": "Surrealism",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "An opening glides through the pool while the tiles and drain stay fixed at the bottom."
+ },
+ {
+  "id": 389,
+  "name": "Northern Renaissance",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A second view in polished brass rewards the same close scrutiny as the glint at the eye of the needle."
+ },
+ {
+  "id": 390,
+  "name": "Blister mosaic",
+  "family": "Materials",
+  "mood": "Awe",
+  "camera": "Orbit",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "One pressed blister feeds its neighbour before the smaller blisters lift into a single dome."
+ },
+ {
+  "id": 391,
+  "name": "Ghanaian kente weaving",
+  "family": "Textile",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Striped warps run between stepped blocks of colour. Neighbouring diamonds slip past one another as the cloth pulls tight."
+ },
+ {
+  "id": 392,
+  "name": "Queue architecture",
+  "family": "Architecture",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A bottleneck draws a rising wall in the plan of a station, then dismantles it one place at a time."
+ },
+ {
+  "id": 393,
+  "name": "Translucent candy electronics",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "A clear violet case turns the release mechanism into the most colourful part of the toy."
+ },
+ {
+  "id": 394,
+  "name": "Cold fire in the bow wave",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Overhead",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "A few bright arcs at the fins linger and curl into a second image of the animal’s path."
+ },
+ {
+  "id": 395,
+  "name": "Nested removals",
+  "family": "Architecture",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A wheeled house passes through its own front door. As the camera swings into line the next crew comes into view."
+ },
+ {
+  "id": 396,
+  "name": "Dutch Golden Age still life",
+  "family": "Painting",
+  "mood": "Elegant",
+  "camera": "Locked",
+  "light": "Reflected",
+  "color": "Gold",
+  "summary": "Broad reflected shapes hold still while a little stroke of white passes from one moving surface to another."
+ },
+ {
+  "id": 397,
+  "name": "Butter strata",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A travelling cut exposes pale rippled edges beneath the glaze and turns brittle layers into a shower of flakes."
+ },
+ {
+  "id": 398,
+  "name": "Chulucanas pottery",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "A brittle grey skin breaks away to expose warm clay bands inside smoke black pottery. The same soft glint crosses both colours."
+ },
+ {
+  "id": 399,
+  "name": "Braided sorting machine",
+  "family": "Graphics",
+  "mood": "Mischievous",
+  "camera": "Follow",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "A flow diagram becomes a working interchange where a burst of parcels physically widens its route."
+ },
+ {
+  "id": 400,
+  "name": "Coaxial precision controls",
+  "family": "Materials",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Sunburst highlights cross concentric metal grooves and break into tiny diamonds on the grip."
+ },
+ {
+  "id": 401,
+  "name": "Sand wings",
+  "family": "Nature",
+  "mood": "Kinetic",
+  "camera": "Tilt",
+  "light": "Underwater",
+  "color": "Teal",
+  "summary": "A pair of sand scrolls exposes a matching hollow where the swimmer had been."
+ },
+ {
+  "id": 402,
+  "name": "Landscapes inside jaws",
+  "family": "Surrealism",
+  "mood": "Eerie",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Blue",
+  "summary": "A cold muzzle frames a sunset, then another muzzle frames another sky before the smallest animal sneezes."
+ },
+ {
+  "id": 403,
+  "name": "Pre-Raphaelite",
+  "family": "Painting",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Red",
+  "summary": "The veins of the hawthorn and the loose ends of the cut plait each catch light through a fine layer of colour."
+ },
+ {
+  "id": 404,
+  "name": "Cloud in broth",
+  "family": "Materials",
+  "mood": "Elegant",
+  "camera": "Follow",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "A pale fringe glows against amber folds, then rises through the glittering surface while a thin thread of broth drains away."
+ },
+ {
+  "id": 405,
+  "name": "Hawaiian quilting",
+  "family": "Textile",
+  "mood": "Tender",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Red appliqué opens into eight matching lobes. Rows of hand stitching cast successively wider echoes of every scallop in cream batting."
+ },
+ {
+  "id": 406,
+  "name": "Gravity histogram",
+  "family": "Science",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "One striped obstruction turns a broad mound into two banks of individually countable brass rings."
+ },
+ {
+  "id": 407,
+  "name": "Soft key monolith",
+  "family": "Materials",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "The rim of a soft key rolls outwards and lends its neighbours the force to throw a finger into the air."
+ },
+ {
+  "id": 408,
+  "name": "Baleen waterfalls",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "A dark wall lifts out of the swell, then the water breaking into hundreds of pours reveals its fine internal structure."
+ },
+ {
+  "id": 409,
+  "name": "Recursive floodwater",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Overhead",
+  "light": "Underwater",
+  "color": "Teal",
+  "summary": "Each splash clears to show the same boot striking the next square through a sheet of moving water."
+ },
+ {
+  "id": 410,
+  "name": "Symbolism",
+  "family": "Painting",
+  "mood": "Eerie",
+  "camera": "Tilt",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "A smile passes from the cheeks to the entire theatre and survives the expression that gave it meaning."
+ },
+ {
+  "id": 411,
+  "name": "Kitchen thunder",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A glossy shell splits to expose rough cream lobes with chestnut crevices, then the whole heap pours through the light."
+ },
+ {
+  "id": 412,
+  "name": "Brazilian golden grass weaving",
+  "family": "Textile",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Parallel highlights run along fine golden stalks. Pale bindings duck into the gaps between successive turns."
+ },
+ {
+  "id": 413,
+  "name": "Sightline auditorium",
+  "family": "Architecture",
+  "mood": "Mischievous",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "From the back row, watch red velvet give way to pearl seat by seat as a lowering brim uncovers the singer."
+ },
+ {
+  "id": 414,
+  "name": "Flush black glass",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Reflected",
+  "color": "Red",
+  "summary": "A bright seam opens in a black mirror and the vertical fins grow in two directions at once."
+ },
+ {
+  "id": 415,
+  "name": "Sky cut from duckweed",
+  "family": "Nature",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Green",
+  "summary": "Paddle strokes tear windows in a roof of leaves. Each gap briefly lights the water below."
+ },
+ {
+  "id": 416,
+  "name": "Palm-sized stage recursion",
+  "family": "Puppetry",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Blue",
+  "summary": "A limp glove gains a wave. Each palm becomes a miniature proscenium where the gesture starts again."
+ },
+ {
+  "id": 417,
+  "name": "Subtractive shadow printing",
+  "family": "Print",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "Two inks find a third colour where their reaching hands meet."
+ },
+ {
+  "id": 418,
+  "name": "Camera obscura",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Pan",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "An upside-down world folds over the features of a second scene and vanishes in direct sun."
+ },
+ {
+  "id": 419,
+  "name": "Needle-felt stop motion",
+  "family": "Textile",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Backlit",
+  "color": "Red",
+  "summary": "A thin halo catches on the ear and the same red fleece travels from the stool to the bow."
+ },
+ {
+  "id": 420,
+  "name": "Stylus topography",
+  "family": "Science",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "A calibrated section rises above a curved track and preserves the moment a probe loses contact."
+ },
+ {
+  "id": 421,
+  "name": "Culinary colour sections",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Tilt",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "The dark crusts part to reveal almost mirrored colour bands, with a single pale bead breaking the symmetry."
+ },
+ {
+  "id": 422,
+  "name": "Sidewinder calligraphy",
+  "family": "Nature",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Cool grooves stay behind the slowest parts of a body that seems to move all at once."
+ },
+ {
+  "id": 423,
+  "name": "Wrinkle transfer",
+  "family": "Surrealism",
+  "mood": "Playful",
+  "camera": "Tilt",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "The wrinkle and the breaker share a travelling edge while the cloth checks and the foam move quite differently."
+ },
+ {
+  "id": 424,
+  "name": "Cut light portraiture",
+  "family": "Print",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "A moving slit of cream light makes a private signal of one eyelid."
+ },
+ {
+  "id": 425,
+  "name": "1980s music video",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "Three complementary shadows echo every punch and merge into one black profile as the lights close in."
+ },
+ {
+  "id": 426,
+  "name": "Dimensional paper animation",
+  "family": "Paper",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Pale cut cores flash as the paper springs open and a single hard fold throws a moving shadow into the next."
+ },
+ {
+  "id": 427,
+  "name": "Dark-field suspension",
+  "family": "Optics",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Neutral",
+  "summary": "Transparent edges kindle against black as the moving liquid tips each facet towards an annular condenser."
+ },
+ {
+  "id": 428,
+  "name": "Radial breakfast layout",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Overhead",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "At table height, the repeated shapes hide a circle. As the camera settles directly above them, one moving piece slips into its only gap."
+ },
+ {
+  "id": 429,
+  "name": "Running on holes",
+  "family": "Optics",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Underwater",
+  "color": "Teal",
+  "summary": "A glossy air pocket makes the invisible support under each stride visible."
+ },
+ {
+  "id": 430,
+  "name": "A skyline with a bite",
+  "family": "Architecture",
+  "mood": "Mischievous",
+  "camera": "Handheld",
+  "light": "Night",
+  "color": "Red",
+  "summary": "Paired blocks close like teeth, flashing through rows of windows on impact. One gold crown on each scale makes the correspondence readable."
+ },
+ {
+  "id": 431,
+  "name": "Reflected colour painting",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Red",
+  "summary": "A travelling band of warm underlight shows who has noticed the approaching guest."
+ },
+ {
+  "id": 432,
+  "name": "Natural-light social documentary",
+  "family": "Cinematography",
+  "mood": "Tender",
+  "camera": "Handheld",
+  "light": "Reflected",
+  "color": "Teal",
+  "summary": "A smile starts before the washing hides it. The operator sidesteps and catches the laugh off-centre in reflected pool light."
+ },
+ {
+  "id": 433,
+  "name": "1930s rubber hose animation",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Neutral",
+  "summary": "Unbroken black curves reverse direction on the beat while the gloves and shoes hang a fraction behind."
+ },
+ {
+  "id": 434,
+  "name": "Selective photobleaching",
+  "family": "Science",
+  "mood": "Eerie",
+  "camera": "Push in",
+  "light": "Emissive",
+  "color": "Teal",
+  "summary": "A rectangular patch heals everywhere except behind a folded barrier whose outline was previously invisible."
+ },
+ {
+  "id": 435,
+  "name": "Suspended noodle calligraphy",
+  "family": "Materials",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "The black strand bundle reads as a brushstroke whose pale counterstroke lands in the soup."
+ },
+ {
+  "id": 436,
+  "name": "A carpet against the grain",
+  "family": "Nature",
+  "mood": "Tender",
+  "camera": "Follow",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A trail of wet shadow flanked by silver needles flips sides when the traveller returns."
+ },
+ {
+  "id": 437,
+  "name": "Sympathetic embroidery",
+  "family": "Textile",
+  "mood": "Playful",
+  "camera": "Change focus",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "As the little satin stitches bunch, the distant roof draws into a deep fluted rosette with its trim still attached."
+ },
+ {
+  "id": 438,
+  "name": "Expanding penumbra wash",
+  "family": "Painting",
+  "mood": "Dreamlike",
+  "camera": "Push in",
+  "light": "Emissive",
+  "color": "Orange",
+  "summary": "Each finger grows a series of widening indigo tidelines as the palm nears the globe."
+ },
+ {
+  "id": 439,
+  "name": "German Expressionist cinema",
+  "family": "Cinematography",
+  "mood": "Eerie",
+  "camera": "Track",
+  "light": "Night",
+  "color": "Neutral",
+  "summary": "A black silhouette breaks into impossible limbs across a forest of leaning doors."
+ },
+ {
+  "id": 440,
+  "name": "Sand animation",
+  "family": "Sculpture",
+  "mood": "Dreamlike",
+  "camera": "Tilt",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "Black grains pile into a solid contour while the narrow furrows between them let the amber table shine through."
+ },
+ {
+  "id": 441,
+  "name": "Stacked focal relief",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Change focus",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "The sharp region climbs through turning gears until both sides of a tiny break can be inspected and joined."
+ },
+ {
+  "id": 442,
+  "name": "Staggered shear in pastry",
+  "family": "Materials",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Pastry slabs slide one after another. Cream stretches into tilted columns, still attached to the glossy layers above and below."
+ },
+ {
+  "id": 443,
+  "name": "Cliff chalk",
+  "family": "Materials",
+  "mood": "Tense",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Only the sliding contacts carve bright parallel scars into the rock."
+ },
+ {
+  "id": 444,
+  "name": "Paired armour",
+  "family": "Surrealism",
+  "mood": "Tender",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Gold",
+  "summary": "An animal and a building share the same defensive gesture, right down to the order in which the rim descends."
+ },
+ {
+  "id": 445,
+  "name": "Expressionism",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "The grimace travels through the room, bending doorposts and biting black strokes into acidic colour."
+ },
+ {
+  "id": 446,
+  "name": "Laminated impact",
+  "family": "Optics",
+  "mood": "Tense",
+  "camera": "Change focus",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "The impact splits a face into dozens of reflected angles while one clear island keeps an eye in focus."
+ },
+ {
+  "id": 447,
+  "name": "Parabolic mirror cabinet",
+  "family": "Optics",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A solid-looking miniature at the opening disappears as soon as the upper mirror tilts, leaving its moving source underneath."
+ },
+ {
+  "id": 448,
+  "name": "Capillary staircase",
+  "family": "Science",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Red",
+  "summary": "A row of curved red surfaces climbs together, settles into distinct levels and triggers a stain at the very last mouth."
+ },
+ {
+  "id": 449,
+  "name": "Editorial halftone",
+  "family": "Print",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "A coarse screen opens a view through a canopy onto finer dots describing two faces."
+ },
+ {
+  "id": 450,
+  "name": "A lake keeps the stars",
+  "family": "Optics",
+  "mood": "Awe",
+  "camera": "Locked",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "A long shutter turns a steady sky into arcs and a disturbed reflection into short rungs."
+ },
+ {
+  "id": 451,
+  "name": "An auditorium of muscle",
+  "family": "Architecture",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Chiaroscuro",
+  "color": "Red",
+  "summary": "A rising ridge of chairs carries into the boards under the performer as the footlights and valance purse like lips."
+ },
+ {
+  "id": 452,
+  "name": "Abstract Expressionism",
+  "family": "Painting",
+  "mood": "Kinetic",
+  "camera": "Overhead",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A single thrust leaves an allover tangle of loaded, broken and almost dry lines."
+ },
+ {
+  "id": 453,
+  "name": "Peeling picture house",
+  "family": "Paper",
+  "mood": "Tender",
+  "camera": "Track",
+  "light": "Night",
+  "color": "Red",
+  "summary": "Curling strips of paste and wet fibres expose successive pairs of lovers until their shadows take over the wall."
+ },
+ {
+  "id": 454,
+  "name": "Two-way louvre carving",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The smile breaks into carved vertical slices before a second expression locks into place."
+ },
+ {
+  "id": 455,
+  "name": "Hydraulic jump relief",
+  "family": "Science",
+  "mood": "Kinetic",
+  "camera": "Tilt",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "A ring of white water separates a transparent disc from a deeper pool and reaches the lip just as the tray tips."
+ },
+ {
+  "id": 456,
+  "name": "Pop Art",
+  "family": "Graphics",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "The same fish repeats in four colours until a silver one leaps free of the pattern."
+ },
+ {
+  "id": 457,
+  "name": "Eyes along the flood line",
+  "family": "Optics",
+  "mood": "Eerie",
+  "camera": "Track",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "A small change in gaze switches on a pair of amber returns deep inside a cool blue scene."
+ },
+ {
+  "id": 458,
+  "name": "Sleepy masonry",
+  "family": "Architecture",
+  "mood": "Quiet",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "Coursed masonry closes like a lid over a row of diminishing tunnel lamps and cuts off their wet reflections."
+ },
+ {
+  "id": 459,
+  "name": "Suprematism",
+  "family": "Painting",
+  "mood": "Elegant",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "The white ground breaks apart beneath a long black diagonal and releases a square of vermilion."
+ },
+ {
+  "id": 460,
+  "name": "Spalling pier",
+  "family": "Materials",
+  "mood": "Tense",
+  "camera": "Pull back",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "A small pit spreads into a falling mass with pale aggregate along its edges and rusted reinforcement behind it."
+ },
+ {
+  "id": 461,
+  "name": "False-depth peepshow",
+  "family": "Architecture",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A shrinking vault makes a short walk feel impossibly deep until a pair of spectacles fills the doorway."
+ },
+ {
+  "id": 462,
+  "name": "Viscous rope coiling",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Tilt",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A fixed feed makes the ribbon of hairpins pile vertically when the belt slows and spill over its divider as it speeds up."
+ },
+ {
+  "id": 463,
+  "name": "Op Art",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "The foam actually squeezes while the rigid striped wall only appears to swell."
+ },
+ {
+  "id": 464,
+  "name": "Night in the rotten log",
+  "family": "Nature",
+  "mood": "Eerie",
+  "camera": "Push in",
+  "light": "Emissive",
+  "color": "Green",
+  "summary": "The amount of solid material left between the eye and a hidden network determines how suddenly the light appears."
+ },
+ {
+  "id": 465,
+  "name": "Watchful gantries",
+  "family": "Architecture",
+  "mood": "Mischievous",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "The swing of the cranes reads as a collective turn of heads, then a single block and tackle tilts down to catch the intruder."
+ },
+ {
+  "id": 466,
+  "name": "Precisionism",
+  "family": "Painting",
+  "mood": "Elegant",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "One blade of blue shade crosses the curved silo walls and the moving curtain of grain."
+ },
+ {
+  "id": 467,
+  "name": "Quick change",
+  "family": "Textile",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "Three loose panels crumple in the dressers’ hands while the singer’s turn opens a wheel of red satin."
+ },
+ {
+  "id": 468,
+  "name": "Hinged looking-glass chorus",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A whole chorus keeps step with a single pair of wooden shoes as two mirrors close."
+ },
+ {
+  "id": 469,
+  "name": "Soap-film saddle",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "A rainbow catches in a shrinking waist and flies apart into two rippling mirrors."
+ },
+ {
+  "id": 470,
+  "name": "Risograph",
+  "family": "Print",
+  "mood": "Tender",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Two spot inks make a violet pendant only where the pink drum covers the cobalt one."
+ },
+ {
+  "id": 471,
+  "name": "A fire crosses a grass sea",
+  "family": "Nature",
+  "mood": "Tense",
+  "camera": "Orbit",
+  "light": "Firelight",
+  "color": "Red",
+  "summary": "An obstacle holds a thin outline of flame after a much wider front has swept through glowing grass."
+ },
+ {
+  "id": 472,
+  "name": "Shivering colonnades",
+  "family": "Architecture",
+  "mood": "Dreamlike",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "A ring of fluted legs bows out while their bases creep in and the ribbed roof nestles over them."
+ },
+ {
+  "id": 473,
+  "name": "Chinese ink wash painting",
+  "family": "Painting",
+  "mood": "Dreamlike",
+  "camera": "Tilt",
+  "light": "Overcast",
+  "color": "Neutral",
+  "summary": "Dark fibres split over the cliffs and vanish into blank paper, leaving a single quivering hem to measure the wind."
+ },
+ {
+  "id": 474,
+  "name": "Wet-plate collodion portraiture",
+  "family": "Optics",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Neutral",
+  "summary": "An oblique edge turns a luminous negative into a silver positive while a moving sitter keeps two profiles."
+ },
+ {
+  "id": 475,
+  "name": "Hand-inked cel animation",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A dark line swells under the sleeping face, chases an elastic jaw and thins again along the lit crown."
+ },
+ {
+  "id": 476,
+  "name": "Structured-light repair",
+  "family": "Optics",
+  "mood": "Eerie",
+  "camera": "Orbit",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "The same bright band takes a jagged path over a crushed cheek and a long smooth curve over the restored smile."
+ },
+ {
+  "id": 477,
+  "name": "Stadium seat choreography",
+  "family": "Architecture",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Red",
+  "summary": "A field of white shells flips to scarlet and leaves a spiral with one conspicuous gap."
+ },
+ {
+  "id": 478,
+  "name": "Frozen plumes",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Teal",
+  "summary": "A white surge decelerates into a still pocket of air inside moving reflections."
+ },
+ {
+  "id": 479,
+  "name": "Flour silhouettes",
+  "family": "Surrealism",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Firelight",
+  "color": "Orange",
+  "summary": "A furrow of eyelashes and a mane of curved locks emerge as airborne flour catches, settles and slides off an invisible coat."
+ },
+ {
+  "id": 480,
+  "name": "Persian miniature painting",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Contrary views of patterned tile floors stack around one dark opening where the falling fruit stays easy to follow."
+ },
+ {
+  "id": 481,
+  "name": "Analogue video art",
+  "family": "Cinematography",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Emissive",
+  "color": "Teal",
+  "summary": "A white glove keeps moving deeper into a spiral of blue-green television glass."
+ },
+ {
+  "id": 482,
+  "name": "Feature CGI with squash and stretch",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The cook stretches into the reach and broadens under the landing as a second squeeze travels up the stack."
+ },
+ {
+  "id": 483,
+  "name": "Event camera chase",
+  "family": "Science",
+  "mood": "Mischievous",
+  "camera": "Overhead",
+  "light": "False colour",
+  "color": "Blue",
+  "summary": "The spinning puck writes white and scarlet crescents, falls silent and leaves its blue reflection stranded under the open goal."
+ },
+ {
+  "id": 484,
+  "name": "Peeling blacklight tape",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Follow",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "A painted line looks flat until it lifts and twists, catching invisible pools of ultraviolet light."
+ },
+ {
+  "id": 485,
+  "name": "Tide marks above the desert",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The lake leaves horizontal white lines that count its pauses across both ends of an emerging arch."
+ },
+ {
+  "id": 486,
+  "name": "Invisible rain shelter",
+  "family": "Optics",
+  "mood": "Tender",
+  "camera": "Tilt",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "A patch of dry cobbles travels between five waterfalls until a rising camera reveals the fingers they spill from."
+ },
+ {
+  "id": 487,
+  "name": "Kalighat painting",
+  "family": "Painting",
+  "mood": "Mischievous",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Sweeping black curves gain weight around a rounding belly while a narrow wash settles inside each stroke."
+ },
+ {
+  "id": 488,
+  "name": "Swing-lens panoramic photography",
+  "family": "Optics",
+  "mood": "Mischievous",
+  "camera": "Pan",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A curved group photograph opens to reveal the same cook holding the same copper pot at both ends."
+ },
+ {
+  "id": 489,
+  "name": "Cinematic anime",
+  "family": "Painting",
+  "mood": "Tender",
+  "camera": "Tilt",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Motion stops at the face while the irises, hanging laundry and last lock of hair finish the thought."
+ },
+ {
+  "id": 490,
+  "name": "Blind cane terrain",
+  "family": "Science",
+  "mood": "Tender",
+  "camera": "Follow",
+  "light": "Emissive",
+  "color": "Teal",
+  "summary": "The staircase exists in luminous fragments exactly as far as the machine has touched."
+ },
+ {
+  "id": 491,
+  "name": "Concert scrim architecture",
+  "family": "Architecture",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A solid striped wall turns transparent in stages and opens into four ranks of red and gold."
+ },
+ {
+  "id": 492,
+  "name": "A migrating river",
+  "family": "Nature",
+  "mood": "Awe",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Pale scrolls on the inside of a moving bend reveal the path the river took to cut itself off."
+ },
+ {
+  "id": 493,
+  "name": "Imprints in living grass",
+  "family": "Nature",
+  "mood": "Dreamlike",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Gold",
+  "summary": "A scrap of sunset takes the shape of a running animal wherever the stems bend aside."
+ },
+ {
+  "id": 494,
+  "name": "Mexican muralism",
+  "family": "Painting",
+  "mood": "Tense",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A bent horizon drives the pull through six closed hands and around a brass pulley into the sweep of a broken blade."
+ },
+ {
+  "id": 495,
+  "name": "Photo booth portraiture",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Four square portraits catch the same velvet folds behind two laughing faces, one face and finally no faces at all."
+ },
+ {
+  "id": 496,
+  "name": "Comic book animation",
+  "family": "Print",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "Ink gathers at the barrel lip on impact, then a field of cyan dots turns beneath a lifted white shoe."
+ },
+ {
+  "id": 497,
+  "name": "Binocular salvage",
+  "family": "Science",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "False colour",
+  "color": "Teal",
+  "summary": "Red and blue contours converge into a broken shell of triangular facets, with a second scan bringing the handle within reach."
+ },
+ {
+  "id": 498,
+  "name": "Inflatable finish architecture",
+  "family": "Architecture",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A bright pennant bends back under a chequered arch. The checks crease around the tip and turn into diamonds on release."
+ },
+ {
+  "id": 499,
+  "name": "A roof of scarlet",
+  "family": "Nature",
+  "mood": "Tender",
+  "camera": "Tilt",
+  "light": "Backlit",
+  "color": "Red",
+  "summary": "The same red leaves make a roof twice, first in transmitted sunlight and then against broken reflections."
+ },
+ {
+  "id": 500,
+  "name": "Electrical contact drawing",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "A fork of light catches on wet whiskers and draws a smiling swimmer out of the dark."
+ },
+ {
+  "id": 501,
+  "name": "Expressive feature animation",
+  "family": "Cinematography",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Red",
+  "summary": "The first smile stays in the lips. The second lifts both cheeks into the lower lids, carrying a pair of bright window reflections with it."
+ },
+ {
+  "id": 502,
+  "name": "Minimalist character animation",
+  "family": "Sculpture",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "A single satin silhouette carries an entire reaction. The soft tip follows the belly into a bump and curls forward into a deep bow."
+ },
+ {
+  "id": 503,
+  "name": "Wet streets at night",
+  "family": "Cinematography",
+  "mood": "Dreamlike",
+  "camera": "Locked",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "A headlamp pulls a broken column of gold through long streaks of red and turquoise on rain-blackened asphalt."
+ },
+ {
+  "id": 504,
+  "name": "High-key black-and-white photography",
+  "family": "Cinematography",
+  "mood": "Elegant",
+  "camera": "Follow",
+  "light": "Overcast",
+  "color": "Neutral",
+  "summary": "White feathers open against pale water and white sky. A black bill and two fine dark legs hold the silhouette together."
+ },
+ {
+  "id": 505,
+  "name": "Reflections in a train window",
+  "family": "Optics",
+  "mood": "Quiet",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A lamp stays in the glass as a whole valley rushes through it. The passing tunnel wall makes a dim travelling companion visible."
+ },
+ {
+  "id": 506,
+  "name": "White seamless packshot",
+  "family": "Cinematography",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "Broad reflections break into fine scallops over white glaze while soft shadows pin the feet to an almost white floor."
+ },
+ {
+  "id": 507,
+  "name": "Black-on-black rim lighting",
+  "family": "Cinematography",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "A thin cool reflection sweeps over piano black shells. A softer broken edge picks out the padded leather against the same black field."
+ },
+ {
+  "id": 508,
+  "name": "Tone-on-tone studio colour",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Pink",
+  "summary": "The bird, pool and backdrop share one pink scale. The sharp cast shadow crosses a curved rim while the softer reflection breaks into rings."
+ },
+ {
+  "id": 509,
+  "name": "Two-tone graphic silhouettes",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Neutral",
+  "summary": "A single diagonal reverses the rider, the three rotating spokes and the road. Slim gaps keep the closest limbs legible where one solid crosses another."
+ },
+ {
+  "id": 510,
+  "name": "Digital rain",
+  "family": "Graphics",
+  "mood": "Awe",
+  "camera": "Follow",
+  "light": "Emissive",
+  "color": "Green",
+  "summary": "White-green heads race down columns of dimmer type. A turning body briefly carries the same alphabet on its skin."
+ },
+ {
+  "id": 511,
+  "name": "Black ink stippling",
+  "family": "Print",
+  "mood": "Tender",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "Small black dots scatter across the lit skin and crowd into the turning edge. White paper shines between the quills."
+ },
+ {
+  "id": 512,
+  "name": "LiDAR point cloud",
+  "family": "Science",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "False colour",
+  "color": "Blue",
+  "summary": "Curved rows of bright returns pick out the kerb, windows and spokes. Moving to one side exposes dark gaps where the scanner could not see."
+ },
+ {
+  "id": 513,
+  "name": "Volumetric LED sculpture",
+  "family": "Sculpture",
+  "mood": "Dreamlike",
+  "camera": "Orbit",
+  "light": "Emissive",
+  "color": "Neutral",
+  "summary": "An entire wingbeat travels through stationary rows of round lights. The same bulbs can become a feather, a splash and a patch of dark water."
+ },
+ {
+  "id": 514,
+  "name": "Pierced modernist sculpture",
+  "family": "Sculpture",
+  "mood": "Quiet",
+  "camera": "Push in",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "The view through the hollow carries as much weight as the surrounding mass. Two changing rims finally enclose a single disk of light."
+ },
+ {
+  "id": 515,
+  "name": "Colour Field soak-stain",
+  "family": "Painting",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A large interval of bare cloth divides two expanses of colour. Their overlap makes a third field with a soft, irregular edge."
+ },
+ {
+  "id": 516,
+  "name": "Japanese gyotaku fish printing",
+  "family": "Print",
+  "mood": "Quiet",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "The object and its reversed imprint meet at a rolling crease. Broad fields of black ink break into the fine repeated grain of scales and rays."
+ },
+ {
+  "id": 517,
+  "name": "Sachplakat object poster",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "One oversized product and one short word share a bare field of colour. A single cast shadow makes the object stand clear of the ink."
+ },
+ {
+  "id": 518,
+  "name": "Groomed fur in feature animation",
+  "family": "Nature",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "The eye travels first. A searching look moves the brow, then the ears, while the pale guard hairs on the moving silhouette catch the last sun."
+ },
+ {
+  "id": 519,
+  "name": "Golden age animal cel animation",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A clean ink contour swells under the jaw and thins over the brow. A springy silhouette with two tones of paint plays against soft woodland brushwork."
+ },
+ {
+  "id": 520,
+  "name": "Layered plumage in feature animation",
+  "family": "Nature",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "The birds answer with their plumage. A travelling hinge motion opens a jeweled fan above each head, with smaller overlapping feathers following the bow down the neck."
+ },
+ {
+  "id": 521,
+  "name": "Variable-width kinetic typography",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "A heavy sans headline changes proportion from one end to the other. Three thin bands run around the dark edges and show the depth of the bend."
+ },
+ {
+  "id": 522,
+  "name": "Didone fashion masthead",
+  "family": "Graphics",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "Vertical stress, very thin unbracketed serifs and upright black stems set the rhythm. One continuous red fold passes through a counter and across the baseline."
+ },
+ {
+  "id": 523,
+  "name": "Y2K liquid chrome lettering",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "Round italic strokes carry a dark horizon between broad white softboxes. Pink and blue kicks bend back through the joins as the letters turn."
+ },
+ {
+  "id": 524,
+  "name": "Hand-bent neon script",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Track",
+  "light": "Emissive",
+  "color": "Red",
+  "summary": "A fine hot core sits inside a coloured glass rim. Cool reflections travel across the unlit lengths before the gas catches, then the same stroke appears in the glazed wall and polished counter."
+ },
+ {
+  "id": 525,
+  "name": "Hidden-line instruction drawing",
+  "family": "Graphics",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "A heavy ink contour encloses white parts. Finer strokes stop at the first solid surface and a single spot red picks out the moving linkage."
+ },
+ {
+  "id": 526,
+  "name": "Engineering blueprint",
+  "family": "Print",
+  "mood": "Kinetic",
+  "camera": "Locked",
+  "light": "False colour",
+  "color": "Blue",
+  "summary": "Opaque white construction profiles sit over a cobalt grid. Fainter dashed bores, dot-dash centre lines and fine dimension arrows distinguish geometry that can only be measured or inferred."
+ },
+ {
+  "id": 527,
+  "name": "Isometric architectural cutaway",
+  "family": "Architecture",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "An open corner exposes two working levels at once. Mint architecture and striped yellow machinery frame the single vermilion object that passes between them."
+ },
+ {
+  "id": 528,
+  "name": "Functionalist industrial design",
+  "family": "Materials",
+  "mood": "Quiet",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "A field of precise holes and a single graduated circle sit on one warm grey shell. Safety orange marks the switch and returns as a pinprick when power reaches the lamp."
+ },
+ {
+  "id": 529,
+  "name": "Kinetic action anime",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Red",
+  "summary": "Compress the body hard before takeoff, hold the airborne silhouette and spend the fastest drawings on one luminous sweep. Hair and silk describe the movement a beat later."
+ },
+ {
+  "id": 530,
+  "name": "Retro mecha anime",
+  "family": "Graphics",
+  "mood": "Awe",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "Break a bold three-colour silhouette into mitred armour, black intake fields and tight chrome highlights. Interrupt a steady camera retreat with short hydraulic movements and a final bank."
+ },
+ {
+  "id": 531,
+  "name": "Romantic fairy-tale CGI",
+  "family": "Cinematography",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "Carry the glow from a tiny visitor across satin, skin and the eyes. Let a long turn through the wrist and neck end in a delicate contact, then hold for the expression."
+ },
+ {
+  "id": 532,
+  "name": "Gothic stop-motion puppetry",
+  "family": "Puppetry",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Firelight",
+  "color": "Red",
+  "summary": "Pair an impossibly long silhouette with an exact little mechanical joke. Stage both in a skewed miniature room and hold the main puppet on twos while springs, teeth and flame move on ones."
+ },
+ {
+  "id": 533,
+  "name": "Colour ASCII art",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Emissive",
+  "color": "Neutral",
+  "summary": "Lines of amber type follow the curvature of a face. Dense capitals catch the light, punctuation holds the half tones and two emerald eyes break the colour rule."
+ },
+ {
+  "id": 534,
+  "name": "One-bit ordered dithering",
+  "family": "Graphics",
+  "mood": "Mischievous",
+  "camera": "Locked",
+  "light": "Night",
+  "color": "Neutral",
+  "summary": "Every dot is ivory or midnight. An eight by eight threshold screen turns the rotating shaft of light into a procession of increasingly dense chequers."
+ },
+ {
+  "id": 535,
+  "name": "Isometric pixel art",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Two pixels across for every one down. Three-tone ramps and an ink-dark contour separate the working parts of a little cutaway world."
+ },
+ {
+  "id": 536,
+  "name": "Hidden-line wireframe",
+  "family": "Graphics",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Emissive",
+  "color": "Neutral",
+  "summary": "Luminous mint meridians describe solid volumes against a near-black field. A second mesh in amber runs out of the spout and rises inside the cup."
+ },
+ {
+  "id": 537,
+  "name": "Soft 3D app icon",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "A pictogram in soft satin relief performs a small trick on its own tile. One bright badge carries the whole change of state."
+ },
+ {
+  "id": 538,
+  "name": "Frosted glass interface",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Transmitted",
+  "color": "Blue",
+  "summary": "A clear lens travelling across a frosted pill brings each choice into focus. The lens casts a short shadow and the outer glass carries a longer one."
+ },
+ {
+  "id": 539,
+  "name": "Mesh gradient abstraction",
+  "family": "Graphics",
+  "mood": "Elegant",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "One broad surface carries several merging pools of colour. A travelling twist brings the far side forward without a cut or a colour seam."
+ },
+ {
+  "id": 540,
+  "name": "Responsive modular layout",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Rounded compartments trade space across fixed gutters. Each miniature responds to its new proportions by revealing more scenery, changing arrangement or redrawing its route."
+ },
+ {
+  "id": 541,
+  "name": "Botanical cyanotype",
+  "family": "Print",
+  "mood": "Quiet",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "Bare paper holds the pale branching forms of the specimen inside a brushy field of Prussian blue. A lifted tip leaves two different exposures."
+ },
+ {
+  "id": 542,
+  "name": "Grisaille illusion painting",
+  "family": "Painting",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A carved niche, a pale bird and their deep shadows all share a thin painted surface. A live visitor casts the one shadow that can leave the picture."
+ },
+ {
+  "id": 543,
+  "name": "American Tonalism",
+  "family": "Painting",
+  "mood": "Quiet",
+  "camera": "Push in",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Umbers and violets draw distant banks into the same soft air. One narrow passage of warm light and its broken reflection carry the eye."
+ },
+ {
+  "id": 544,
+  "name": "Bent wire portraiture",
+  "family": "Sculpture",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Open wire bends describe a face at several depths. The same curves cast a second portrait with a different view of the ear, brow and cheek."
+ },
+ {
+  "id": 545,
+  "name": "Tidal land art",
+  "family": "Sculpture",
+  "mood": "Quiet",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "Two arrangements of the same local material share a footprint. A natural change in water level makes the second one legible."
+ },
+ {
+  "id": 546,
+  "name": "Sculpted cartoon caricature",
+  "family": "Sculpture",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "Hard wedges over tiny eyes give way to ballooning cheeks. The moustache overshoots the face on each change of direction."
+ },
+ {
+  "id": 547,
+  "name": "Anthropomorphic feature comedy",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A formal coat stays almost perfectly still as two unruly ears launch and catch the hat."
+ },
+ {
+  "id": 548,
+  "name": "Luminous elemental animation",
+  "family": "Atmosphere",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "A cloud folds into a squint as its cool core brightens. The flower below opens and warms the cloud from underneath."
+ },
+ {
+  "id": 549,
+  "name": "Mechanical pantomime",
+  "family": "Cinematography",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "A rigid machine notices something by lifting its working end. The elbow leans in and the last small swing at the hook reveals how carefully it has stopped."
+ },
+ {
+  "id": 550,
+  "name": "Painterly dramatic animation",
+  "family": "Painting",
+  "mood": "Tense",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "Set one fixed expression against a fragile, changing one. Drag broad bands of pigment across both faces and let the spotlight catch a few sharp edges of silver, wet skin and gold."
+ },
+ {
+  "id": 551,
+  "name": "Early ray-traced CGI",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "Polished primitives mirror a bright square lamp and a tiled floor. The glass turns the same grid upside down against a strip of blue sky."
+ },
+ {
+  "id": 552,
+  "name": "Synthwave",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Follow",
+  "light": "Sunset",
+  "color": "Pink",
+  "summary": "A giant striped sun holds the horizon as violet triangles stream past, their colours flashing on the bevels of a low wedge."
+ },
+ {
+  "id": 553,
+  "name": "Digital glitch",
+  "family": "Graphics",
+  "mood": "Mischievous",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "Horizontal jumps in position and time break up a single moving object. Red and cyan edges leak into short runs of missing data as its parts slide apart."
+ },
+ {
+  "id": 554,
+  "name": "Lorenz strange attractor",
+  "family": "Science",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Emissive",
+  "color": "Neutral",
+  "summary": "A single wandering orbit traces two luminous coils in space. The gaps between the turns tighten into fine bands, then open around a pair of dark eyes."
+ },
+ {
+  "id": 555,
+  "name": "Circuit board macro",
+  "family": "Cinematography",
+  "mood": "Elegant",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "A narrow plane of focus travels over green solder mask. Reflections slip around tiny bent pins while plated holes, component markings and gold bond wires give the board its scale."
+ },
+ {
+  "id": 556,
+  "name": "Knolling",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Overhead",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Loose tools square up in groups. Three graphite points, a notebook edge and the ends of the handles all come close to one line."
+ },
+ {
+  "id": 557,
+  "name": "Editorial duotone",
+  "family": "Print",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "Violet shadows and acid yellow light describe the entire photograph. The middle values carry fine relief right through the striped skin."
+ },
+ {
+  "id": 558,
+  "name": "Split-screen match cut",
+  "family": "Graphics",
+  "mood": "Mischievous",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "Three sets share the same horizon. A single yellow ball crosses both joins and changes its meaning when it lands."
+ },
+ {
+  "id": 559,
+  "name": "Gatefold magazine cover",
+  "family": "Paper",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Two semicircular cuts frame the bud. As the jacket opens they become matching scallops at the outer edges and the flower outgrows the original aperture."
+ },
+ {
+  "id": 560,
+  "name": "Sports broadcast opener",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "An orbiting camera catches two arcs travelling at different speeds around a single sporting emblem. The open blades close into a crest as the orbit settles."
+ },
+ {
+  "id": 561,
+  "name": "Micro-CT slice stack",
+  "family": "Science",
+  "mood": "Awe",
+  "camera": "Pull back",
+  "light": "Transmitted",
+  "color": "Neutral",
+  "summary": "Grey sections accumulate into a translucent volume. A bright cutting plane travels from the outer wall to the spiral centre and turns face on to expose the chambers."
+ },
+ {
+  "id": 562,
+  "name": "Doppler velocity radar",
+  "family": "Science",
+  "mood": "Tense",
+  "camera": "Tilt",
+  "light": "False colour",
+  "color": "Blue",
+  "summary": "A fan of luminous rays updates a dark range grid one bearing at a time. Inbound returns turn green and outbound returns turn red, exposing the two sides of a vortex."
+ },
+ {
+  "id": 563,
+  "name": "Force-directed network",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "Two airy clusters on ivory move under the pull of their links. The bridge recoils when it breaks and the arriving pulse changes a whole community from grey to orange."
+ },
+ {
+  "id": 564,
+  "name": "Global flow map",
+  "family": "Graphics",
+  "mood": "Awe",
+  "camera": "Orbit",
+  "light": "Emissive",
+  "color": "Blue",
+  "summary": "Amber traffic rides raised great-circle arcs over a cool dotted globe. The line weight and spacing of moving lights carry the traffic pattern across the turning horizon."
+ },
+ {
+  "id": 565,
+  "name": "Spectral waterfall",
+  "family": "Science",
+  "mood": "Kinetic",
+  "camera": "Orbit",
+  "light": "Emissive",
+  "color": "Orange",
+  "summary": "A bright orange frequency trace leaves a violet wake. The pitch bends once in the newest row and that bend travels backwards through a three-dimensional field of harmonics."
+ },
+ {
+  "id": 566,
+  "name": "Low-pressure sodium night",
+  "family": "Cinematography",
+  "mood": "Quiet",
+  "camera": "Track",
+  "light": "Night",
+  "color": "Orange",
+  "summary": "A narrow amber spectrum collapses every surface to one hue. A passing beam brings the paint colours back one strip at a time."
+ },
+ {
+  "id": 567,
+  "name": "Epic moonlit silhouette",
+  "family": "Cinematography",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Blue",
+  "summary": "A single dark contour turns against a vast pale disc. Tiny windows and a startled flock put a familiar scale beneath the silhouette."
+ },
+ {
+  "id": 568,
+  "name": "Single practical lighting",
+  "family": "Cinematography",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Chiaroscuro",
+  "color": "Orange",
+  "summary": "A visible source motivates each shadow, reflection and change of exposure. The face comes to life when it turns into the light."
+ },
+ {
+  "id": 569,
+  "name": "Searchlight in sea fog",
+  "family": "Cinematography",
+  "mood": "Tense",
+  "camera": "Track",
+  "light": "Night",
+  "color": "Blue",
+  "summary": "A moving cone of light reveals airborne moisture. A wing interrupts the beam and casts one shadow through both fog and canvas."
+ },
+ {
+  "id": 570,
+  "name": "Long-lens aerial perspective",
+  "family": "Cinematography",
+  "mood": "Quiet",
+  "camera": "Pan",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "A long lens brings far-apart subjects into the same patch of sky. Contrast falls away with distance until a succession of ridges dissolves into the light."
+ },
+ {
+  "id": 571,
+  "name": "Pushed black-and-white 35 mm",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Handheld",
+  "light": "Chiaroscuro",
+  "color": "Neutral",
+  "summary": "A hard lamp picks out a bead of water or a chrome edge against a deep, grainy black. The mid-tones climb steeply into those silver highlights."
+ },
+ {
+  "id": 572,
+  "name": "Reflected infrared photography",
+  "family": "Cinematography",
+  "mood": "Dreamlike",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Neutral",
+  "summary": "Sunlit leaves and reed blades glow almost white against a black sky. Dark fabric and bark retain their texture, even when they share the same sunlight."
+ },
+ {
+  "id": 573,
+  "name": "Tungsten-balanced colour negative",
+  "family": "Cinematography",
+  "mood": "Tender",
+  "camera": "Push in",
+  "light": "Night",
+  "color": "Orange",
+  "summary": "Street light goes deep blue around an amber shop interior. Bulbs keep hot white centres with a thin copper fringe, while the bread holds its crust colour."
+ },
+ {
+  "id": 574,
+  "name": "Bleach bypass print",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Overcast",
+  "color": "Neutral",
+  "summary": "Hard black recesses, glancing silver edges and a residue of oxide red. The moving surface reveals a little more colour whenever it leaves the reflection."
+ },
+ {
+  "id": 575,
+  "name": "Super 8 daylight reversal",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Handheld",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "Dense red and yellow vinyl against a turquoise sea, with pearly whites that run quickly into the shoulder. The small gate wanders slightly as the operator follows the bounce."
+ },
+ {
+  "id": 576,
+  "name": "Reduction linocut",
+  "family": "Print",
+  "mood": "Quiet",
+  "camera": "Overhead",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "The printable surface shrinks as the image gains colour. A moon, a narrow beam and a line of surf survive because the block loses those areas before the darker passes."
+ },
+ {
+  "id": 577,
+  "name": "Sculptural encaustic painting",
+  "family": "Painting",
+  "mood": "Quiet",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "Pigment hangs at different depths beneath a translucent skin. A pass of heat clears the image and leaves a smoother path through the raised marks as the wax cools."
+ },
+ {
+  "id": 578,
+  "name": "Haitian cut iron sculpture",
+  "family": "Sculpture",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "Dark pierced foliage holds a raised metal bird. Bright punched marks catch the light directly while the open slots leave a second, softer pattern on the plaster."
+ },
+ {
+  "id": 579,
+  "name": "Historiated initial",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Gold",
+  "summary": "A miniature story lives inside the first capital of the word. Gilded relief catches the light as the action spills over the ruled page and into the floral margin."
+ },
+ {
+  "id": 580,
+  "name": "Polish theatre poster",
+  "family": "Print",
+  "mood": "Mischievous",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "A single improbable object carries both the image and the lettering. Red brush marks, an almost solid black and the warm colour of the paper hold the whole picture together."
+ },
+ {
+  "id": 581,
+  "name": "Rotating polariser",
+  "family": "Cinematography",
+  "mood": "Quiet",
+  "camera": "Track",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "The lens turns through a half circle. A reflected canopy thins to a veil and builds back up while a lily on the surface keeps its full colour."
+ },
+ {
+  "id": 582,
+  "name": "Anamorphic focus pull",
+  "family": "Cinematography",
+  "mood": "Dreamlike",
+  "camera": "Change focus",
+  "light": "Night",
+  "color": "Orange",
+  "summary": "A short slide and a single change of focus trade a ring of upright ovals for the spokes and cabins of a ride. One hard lamp leaves a fine horizontal blue streak."
+ },
+ {
+  "id": 583,
+  "name": "Vertigo dolly zoom",
+  "family": "Cinematography",
+  "mood": "Awe",
+  "camera": "Pull back",
+  "light": "Backlit",
+  "color": "Blue",
+  "summary": "A figure holds the same size while the foreground folds inward and a far object grows until it fills the sky."
+ },
+ {
+  "id": 584,
+  "name": "Rear-curtain flash",
+  "family": "Cinematography",
+  "mood": "Kinetic",
+  "camera": "Track",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "Two glowing wheels draw amber trails through blue shadow. At the leading edge a white flash picks out the eyelets and crossed laces."
+ },
+ {
+  "id": 585,
+  "name": "Petzval portrait",
+  "family": "Optics",
+  "mood": "Tender",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Gold",
+  "summary": "The eyes stay sharp in a small central field. Round highlights just behind the head stretch into tangential crescents near the corners, making still trees seem to swirl."
+ },
+ {
+  "id": 586,
+  "name": "Bright-field glass photography",
+  "family": "Optics",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Transmitted",
+  "color": "Neutral",
+  "summary": "A luminous diffuser fills the centre of a clear vessel while two black flags draw out its contour. The thick foot contains an inverted copy of the studio."
+ },
+ {
+  "id": 587,
+  "name": "Cloud tank effects photography",
+  "family": "Atmosphere",
+  "mood": "Awe",
+  "camera": "Locked",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "A live volume of suspended dye becomes a towering thunderhead. A separately lit miniature in front of the plume fixes the apparent scale."
+ },
+ {
+  "id": 588,
+  "name": "Hard sunlight still life",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "A low, hard key projects a second silhouette onto a field of yellow. The transparent lenses colour the light inside the sharp shadow of the frame."
+ },
+ {
+  "id": 589,
+  "name": "Dappled daylight",
+  "family": "Cinematography",
+  "mood": "Quiet",
+  "camera": "Locked",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "A pattern of leaves bends over a rounded jug, opens into a pool of light and softens on the plaster behind it. One stem moves with the same breeze."
+ },
+ {
+  "id": 590,
+  "name": "Split lighting with colour gels",
+  "family": "Cinematography",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Two opposing strips of coloured light divide a neutral sculpture into warm and cool faces. The ridges break up the boundary and the glossy centre shows both sources."
+ },
+ {
+  "id": 591,
+  "name": "Mid-century limited animation",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "Build a sharp silhouette from a triangular jacket, tiny ankles and two long diagonals. Hold most of it still while a hand, a tail or a single glance delivers the beat."
+ },
+ {
+  "id": 592,
+  "name": "Chibi anime",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Green",
+  "summary": "Put great weight in the head and almost none in the torso. Huge jewel eyes fold into a pair of brush curves on effort, impact and delight."
+ },
+ {
+  "id": 593,
+  "name": "Anime background painting",
+  "family": "Painting",
+  "mood": "Awe",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "Set hard little notes of roof glaze and dark wire against a broad painted sky. Let one bend of cloth register the same wind as the whole valley."
+ },
+ {
+  "id": 594,
+  "name": "Newspaper comic strip",
+  "family": "Print",
+  "mood": "Mischievous",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Keep the setup, escalation and punch line visible together. Let the earlier characters glance towards the last panel when its action overtakes theirs."
+ },
+ {
+  "id": 595,
+  "name": "Preschool playdough animation",
+  "family": "Puppetry",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "Build a toy from thumbed balls, thick rolls and pinched discs. Let a single bright lump change jobs through a press that a small child could imitate."
+ },
+ {
+  "id": 596,
+  "name": "Japanese minimalism",
+  "family": "Architecture",
+  "mood": "Quiet",
+  "camera": "Track",
+  "light": "Transmitted",
+  "color": "Orange",
+  "summary": "A dark timber grid divides the pale light. As the centre opens, the garden becomes the largest composition in the room."
+ },
+ {
+  "id": 597,
+  "name": "Scandinavian interior design",
+  "family": "Architecture",
+  "mood": "Quiet",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Neutral",
+  "summary": "A pale timber silhouette stands in a patch of window light. One dark woven accent connects the chair to the leaves across the room."
+ },
+ {
+  "id": 598,
+  "name": "Memphis Milano",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A clock balances on splayed red legs and a ball foot. Crooked black marks follow the printed laminate while larger black and white stripes turn through the arch."
+ },
+ {
+  "id": 599,
+  "name": "Googie roadside architecture",
+  "family": "Architecture",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Emissive",
+  "color": "Red",
+  "summary": "A butterfly roof and raked supports turn the building itself into a roadside sign. The smaller fins on the approaching car pick up the same angle."
+ },
+ {
+  "id": 600,
+  "name": "White architectural model photography",
+  "family": "Architecture",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "The whole building sits on the exposed edge of a layered board. Card thickness, a fine handrail and the tree crowns establish its scale before the mechanism moves."
+ },
+ {
+  "id": 601,
+  "name": "Low-poly landscape",
+  "family": "Nature",
+  "mood": "Quiet",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Red",
+  "summary": "Large triangular planes carry a few decisive colours from the snow line down to the lake. Each plane holds a single shade while the light changes across the range."
+ },
+ {
+  "id": 602,
+  "name": "Early home-console 3D",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Orange",
+  "summary": "Blocky polygons carry small, sharply sampled textures. As the camera swings, the corners step across a coarse grid and the tiled floor bends along the triangle diagonals."
+ },
+ {
+  "id": 603,
+  "name": "Grey clay render",
+  "family": "Sculpture",
+  "mood": "Quiet",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "One matte grey material covers every part of the sculpture. Soft light rakes across the relief and drops into the openings between the toes, eyelids and individual scales."
+ },
+ {
+  "id": 604,
+  "name": "Lenticular 3D print",
+  "family": "Optics",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "Fine vertical lenses run across the face of a rigid card. The border turns as a single object while near and far details slide in opposite directions inside it."
+ },
+ {
+  "id": 605,
+  "name": "Glossy eco-futurism",
+  "family": "Optics",
+  "mood": "Dreamlike",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Blue",
+  "summary": "A clear glossy sphere magnifies an immaculate piece of nature. Lime foliage, cyan water and rounded white technology share the same bright sky and curved reflections."
+ },
+ {
+  "id": 606,
+  "name": "Gond animal painting",
+  "family": "Painting",
+  "mood": "Dreamlike",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Gold",
+  "summary": "Trains of seeds and short strokes follow each form. The same marks change scale and direction as the animal turns into a tree in leaf."
+ },
+ {
+  "id": 607,
+  "name": "İznik underglaze ceramics",
+  "family": "Materials",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Reflected",
+  "color": "Blue",
+  "summary": "A sweeping serrated saz leaf gathers a loose spray of tulips and carnations. Fine dark contours separate cobalt, turquoise and raised red slip on a creamy white ground."
+ },
+ {
+  "id": 608,
+  "name": "Tingatinga enamel painting",
+  "family": "Painting",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Sunset",
+  "color": "Orange",
+  "summary": "Spotted black birds stand in clear profile against a wide smooth band of colour. Glossy wing marks, crown tips and bright round eyes carry the movement."
+ },
+ {
+  "id": 609,
+  "name": "Ayacucho retablo",
+  "family": "Sculpture",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Daylight",
+  "color": "Red",
+  "summary": "A pair of flowered shutters frames a crowded little world in two registers. Bright bands of colour recur on the shelf edges, the skirts and the animals’ blankets."
+ },
+ {
+  "id": 610,
+  "name": "Byzantine icon painting",
+  "family": "Painting",
+  "mood": "Awe",
+  "camera": "Push in",
+  "light": "Reflected",
+  "color": "Orange",
+  "summary": "A solemn three-quarter face rises through bands of warm tempera. Lines of gold divide the vermilion feathers against a luminous, tooled ground."
+ },
+ {
+  "id": 611,
+  "name": "Automotive strip lighting",
+  "family": "Cinematography",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "Moving strips of white light trace the curves of a stationary car. Long unbroken reflections describe the bonnet and doors before the camera reaches a low side view."
+ },
+ {
+  "id": 612,
+  "name": "Tilt-shift time-lapse photography",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Track",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "A high oblique view and a sharply tilted plane of focus turn a whole waterfront into a working model. The traffic sorts itself into bands of different speeds."
+ },
+ {
+  "id": 613,
+  "name": "Luxury watch photography",
+  "family": "Cinematography",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "A narrow rake of light picks out minute repeated cuts in an enamel-blue surface. A second, cleaner reflection runs along the rounded precious metal edge."
+ },
+ {
+  "id": 614,
+  "name": "Backlit beverage photography",
+  "family": "Cinematography",
+  "mood": "Elegant",
+  "camera": "Push in",
+  "light": "Backlit",
+  "color": "Orange",
+  "summary": "The brightest light comes through the drink, revealing its colour and clarity. A cold rim of light separates the outside beads from the rising bubbles."
+ },
+ {
+  "id": 615,
+  "name": "Aerial wildlife tracking",
+  "family": "Cinematography",
+  "mood": "Awe",
+  "camera": "Follow",
+  "light": "Daylight",
+  "color": "Green",
+  "summary": "A wide lens flies beside the animal and slips behind it as a gorge opens below. Nearby treetops rush past while distant ridges shift slowly through haze."
+ },
+ {
+  "id": 616,
+  "name": "Negative-space logo reveal",
+  "family": "Graphics",
+  "mood": "Elegant",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "The symbol appears in the last sliver of white ground between two blue castings."
+ },
+ {
+  "id": 617,
+  "name": "Industrial design marker sketch",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Black ellipses run past a cobalt shell while broad marker strokes break into white paper at its crown."
+ },
+ {
+  "id": 618,
+  "name": "Levitating food photography",
+  "family": "Cinematography",
+  "mood": "Playful",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Gold",
+  "summary": "A full sandwich hangs in the air in six distinct bands. The space between them closes from the bottom up."
+ },
+ {
+  "id": 619,
+  "name": "Schematic transit map",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Overhead",
+  "light": "Studio",
+  "color": "Teal",
+  "summary": "A yellow passenger changes lines at one white ring. At the next crossing, a raised blue track carries it right over the red."
+ },
+ {
+  "id": 620,
+  "name": "Folding carton mock-up",
+  "family": "Paper",
+  "mood": "Elegant",
+  "camera": "Orbit",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "A printed net closes around its contents and a split citrus slice becomes one image across two faces."
+ },
+ {
+  "id": 621,
+  "name": "Editorial double exposure",
+  "family": "Cinematography",
+  "mood": "Dreamlike",
+  "camera": "Track",
+  "light": "Backlit",
+  "color": "Neutral",
+  "summary": "A landscape keeps its own horizon inside a walking animal. Echo the curve of its back with the ridges and let one element of the second exposure cross the outline."
+ },
+ {
+  "id": 622,
+  "name": "Product colourway lineup",
+  "family": "Cinematography",
+  "mood": "Elegant",
+  "camera": "Pull back",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "One product gives way to a shallow fan of identical forms in three finishes. Dark fittings, the width of the reflections and a common contact shadow tie them together."
+ },
+ {
+  "id": 623,
+  "name": "Gold foil stationery",
+  "family": "Print",
+  "mood": "Elegant",
+  "camera": "Overhead",
+  "light": "Reflected",
+  "color": "Gold",
+  "summary": "The foil leaves a fine metallic impression in dark, textured stock. A moving bank of light passes along the gold while the paper holds its diffuse colour."
+ },
+ {
+  "id": 624,
+  "name": "Isotype pictorial statistics",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Each small bird counts as one. A fixed pitch and unchanging scale let the viewer read a difference between rows by the number of occupied positions alone."
+ },
+ {
+  "id": 625,
+  "name": "Inflatable typography",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Follow",
+  "light": "Studio",
+  "color": "Red",
+  "summary": "Two sheets of glossy red film swell from a shared outline. Broad white reflections replace the small, broken ones as pressure smooths the faces. A fine lip remains around every curve."
+ },
+ {
+  "id": 626,
+  "name": "Neumorphic controls",
+  "family": "Graphics",
+  "mood": "Quiet",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Neutral",
+  "summary": "Make every part from the same pale material. The only sign of a change of state is a reversal of relief, followed by a shift in the temperature of the light."
+ },
+ {
+  "id": 627,
+  "name": "Turned wooden toys",
+  "family": "Materials",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Let a few turned volumes and one spot of paint carry the character. Give the grain a direction through the solid and let the curved base dictate the movement."
+ },
+ {
+  "id": 628,
+  "name": "Long-shadow graphics",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Pull back",
+  "light": "Daylight",
+  "color": "Teal",
+  "summary": "Tie a small, bright object to an oversized diagonal shadow. Reserve the strongest detail for the far end of that shadow, where an unexpected second image comes into focus."
+ },
+ {
+  "id": 629,
+  "name": "Wayfinding pictograms",
+  "family": "Graphics",
+  "mood": "Kinetic",
+  "camera": "Locked",
+  "light": "Studio",
+  "color": "Blue",
+  "summary": "Use a sign’s limited vocabulary to tell the whole story. Keep the figure, luggage and doorway white against blue, then spend one accent colour on the change of direction."
+ },
+ {
+  "id": 630,
+  "name": "Liquid motion graphics",
+  "family": "Graphics",
+  "mood": "Playful",
+  "camera": "Push in",
+  "light": "Studio",
+  "color": "Orange",
+  "summary": "Use one uninterrupted glossy surface against an empty pale field. Let two large curves stretch a thin neck and give that neck a small shape of its own."
+ }
+]
