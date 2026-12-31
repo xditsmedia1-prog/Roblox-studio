@@ -1,0 +1,875 @@
+{
+  "title": "Three Steps Behind",
+  "durationSec": 145.338,
+  "pauses": {
+    "part1_to_part2_breath_sec": 0.65,
+    "climax_silence_drop_start_sec": 142.12,
+    "climax_silence_drop_end_sec": 142.67,
+    "climax_silence_drop_sec": 0.55
+  },
+  "lines": [
+    {
+      "index": 0,
+      "speaker": "narrator",
+      "restExpr": "smile",
+      "dodge_prop": false,
+      "start": 0.0,
+      "end": 10.06,
+      "text": "My best friend Maya never walked beside me. She always walked three steps behind. Whenever it rained, she tilted her yellow umbrella over my shoulder and let her own sleeve soak."
+    },
+    {
+      "index": 1,
+      "speaker": "maya",
+      "restExpr": "smile",
+      "dodge_prop": false,
+      "start": 10.88,
+      "end": 11.92,
+      "text": "I like the rain."
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "restExpr": "smile",
+      "dodge_prop": false,
+      "start": 12.68,
+      "end": 16.24,
+      "text": "At lunch, she always took the burnt toast and slid me the warm half."
+    },
+    {
+      "index": 3,
+      "speaker": "maya",
+      "restExpr": "smile",
+      "dodge_prop": false,
+      "start": 16.24,
+      "end": 18.16,
+      "text": "Burnt tastes crunchier."
+    },
+    {
+      "index": 4,
+      "speaker": "narrator",
+      "restExpr": "smile",
+      "dodge_prop": false,
+      "start": 18.82,
+      "end": 31.06,
+      "text": "Even inside photo booths, she stood half a step back, staring at me instead of the camera. For eight years, I thought that was just Maya being weird. One Tuesday senior year, I finally teased her about it."
+    },
+    {
+      "index": 5,
+      "speaker": "leo_dialogue",
+      "restExpr": "smile",
+      "dodge_prop": false,
+      "start": 31.66,
+      "end": 33.48,
+      "text": "Why do you always stay three steps behind me?"
+    },
+    {
+      "index": 6,
+      "speaker": "narrator",
+      "restExpr": "shy_blush",
+      "dodge_prop": false,
+      "start": 34.22,
+      "end": 37.16,
+      "text": "She tucked a folded paper strip into her pocket and smiled."
+    },
+    {
+      "index": 7,
+      "speaker": "maya",
+      "restExpr": "shy_blush",
+      "dodge_prop": false,
+      "start": 38.18,
+      "end": 39.44,
+      "text": "So I can catch you if you trip."
+    },
+    {
+      "index": 8,
+      "speaker": "narrator",
+      "restExpr": "smile",
+      "dodge_prop": false,
+      "start": 40.1,
+      "end": 62.16,
+      "text": "The night before I left for college, I wanted to tell her everything. I asked her to meet me at our old bus stop at eight. It poured. I stood there holding two hot chocolates. At 8:12, footsteps splashed up behind me. I spun around grinning. It wasn't Maya. It was her little sister, crying, holding Maya's yellow umbrella and a soaked envelope."
+    },
+    {
+      "index": 9,
+      "speaker": "sister",
+      "restExpr": "sad_tears",
+      "dodge_prop": false,
+      "start": 62.86,
+      "end": 68.32,
+      "text": "She left for the airport an hour ago. She said don't open this until you stop laughing."
+    },
+    {
+      "index": 10,
+      "speaker": "narrator",
+      "restExpr": "sad",
+      "dodge_prop": true,
+      "start": 69.34,
+      "end": 81.52,
+      "text": "I tore open Maya's rain-soaked envelope right under the bus stop lamp. Inside were 14 photo booth strips from age 10 to 18. And taped to the very last strip was a folded yellow note."
+    },
+    {
+      "index": 11,
+      "speaker": "narrator",
+      "restExpr": "shocked",
+      "dodge_prop": false,
+      "start": 82.08,
+      "end": 83.44,
+      "text": "My hands shook as I read it."
+    },
+    {
+      "index": 12,
+      "speaker": "maya",
+      "restExpr": "sad_tears",
+      "dodge_prop": false,
+      "start": 84.1,
+      "end": 104.62,
+      "text": "You thought I liked the rain? My left shoulder was always freezing. I just liked keeping yours dry. You thought I liked burnt toast? No. You just smiled bigger with the warm half. And I walked three steps behind you for eight years. Because if I walked beside you, you'd see me blushing every time you laughed."
+    },
+    {
+      "index": 13,
+      "speaker": "narrator",
+      "restExpr": "shocked",
+      "dodge_prop": true,
+      "start": 105.27,
+      "end": 113.91,
+      "text": "At the bottom, one stamped line stared back at me. Flight 412, Gate 6, boarding 9:05. I checked my phone. 8:24."
+    },
+    {
+      "index": 14,
+      "speaker": "narrator",
+      "restExpr": "determined",
+      "dodge_prop": false,
+      "start": 114.61,
+      "end": 134.04,
+      "text": "I didn't think. I grabbed her yellow umbrella and sprinted through the rain. At 8:58, I reached the terminal glass, completely soaked. She was sitting right inside with her suitcase, staring at the floor. I tapped the glass twice. She looked up, dropped her earbuds, and pushed straight back through the automatic doors into the rain."
+    },
+    {
+      "index": 15,
+      "speaker": "maya",
+      "restExpr": "shocked",
+      "dodge_prop": false,
+      "start": 134.78,
+      "end": 136.38,
+      "text": "Why are you soaking wet?"
+    },
+    {
+      "index": 16,
+      "speaker": "narrator",
+      "restExpr": "smile",
+      "dodge_prop": false,
+      "start": 137.24,
+      "end": 141.02,
+      "text": "I stepped three paces behind her and tilted the yellow umbrella over her shoulder."
+    },
+    {
+      "index": 17,
+      "speaker": "leo_dialogue",
+      "restExpr": "smile",
+      "dodge_prop": false,
+      "start": 142.71,
+      "end": 143.87,
+      "text": "My turn to catch you if you trip."
+    }
+  ],
+  "speech_spans": [
+    {
+      "speaker": "maya",
+      "restExpr": "smile",
+      "start": 10.88,
+      "end": 11.92,
+      "words": [
+        [
+          "I",
+          10.88,
+          11.4
+        ],
+        [
+          "like",
+          11.4,
+          11.56
+        ],
+        [
+          "the",
+          11.56,
+          11.72
+        ],
+        [
+          "rain.",
+          11.72,
+          11.92
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "smile",
+      "start": 16.24,
+      "end": 18.16,
+      "words": [
+        [
+          "Burnt",
+          16.24,
+          17.24
+        ],
+        [
+          "tastes",
+          17.24,
+          17.44
+        ],
+        [
+          "crunchier.",
+          17.44,
+          18.16
+        ]
+      ]
+    },
+    {
+      "speaker": "leo_dialogue",
+      "restExpr": "smile",
+      "start": 31.66,
+      "end": 33.48,
+      "words": [
+        [
+          "Why",
+          31.66,
+          31.8
+        ],
+        [
+          "do",
+          31.8,
+          31.84
+        ],
+        [
+          "you",
+          31.84,
+          31.94
+        ],
+        [
+          "always",
+          31.94,
+          32.1
+        ],
+        [
+          "stay",
+          32.1,
+          32.34
+        ],
+        [
+          "three",
+          32.34,
+          32.64
+        ],
+        [
+          "steps",
+          32.64,
+          32.92
+        ],
+        [
+          "behind",
+          32.92,
+          33.24
+        ],
+        [
+          "me?",
+          33.24,
+          33.48
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "shy_blush",
+      "start": 38.18,
+      "end": 39.44,
+      "words": [
+        [
+          "So",
+          38.18,
+          38.44
+        ],
+        [
+          "I",
+          38.44,
+          38.54
+        ],
+        [
+          "can",
+          38.54,
+          38.66
+        ],
+        [
+          "catch",
+          38.66,
+          38.86
+        ],
+        [
+          "you",
+          38.86,
+          39.04
+        ],
+        [
+          "if",
+          39.04,
+          39.16
+        ],
+        [
+          "you",
+          39.16,
+          39.26
+        ],
+        [
+          "trip.",
+          39.26,
+          39.44
+        ]
+      ]
+    },
+    {
+      "speaker": "sister",
+      "restExpr": "sad_tears",
+      "start": 62.86,
+      "end": 65.08,
+      "words": [
+        [
+          "She",
+          62.86,
+          63.14
+        ],
+        [
+          "left",
+          63.14,
+          63.38
+        ],
+        [
+          "for",
+          63.38,
+          63.64
+        ],
+        [
+          "the",
+          63.64,
+          63.76
+        ],
+        [
+          "airport",
+          63.76,
+          64.06
+        ],
+        [
+          "an",
+          64.06,
+          64.36
+        ],
+        [
+          "hour",
+          64.36,
+          64.74
+        ],
+        [
+          "ago.",
+          64.74,
+          65.08
+        ]
+      ]
+    },
+    {
+      "speaker": "sister",
+      "restExpr": "sad_tears",
+      "start": 65.44,
+      "end": 65.8,
+      "words": [
+        [
+          "She",
+          65.44,
+          65.56
+        ],
+        [
+          "said",
+          65.56,
+          65.8
+        ]
+      ]
+    },
+    {
+      "speaker": "sister",
+      "restExpr": "sad_tears",
+      "start": 66.14,
+      "end": 68.32,
+      "words": [
+        [
+          "don't",
+          66.14,
+          66.42
+        ],
+        [
+          "open",
+          66.42,
+          66.7
+        ],
+        [
+          "this",
+          66.7,
+          66.92
+        ],
+        [
+          "until",
+          66.92,
+          67.2
+        ],
+        [
+          "you",
+          67.2,
+          67.62
+        ],
+        [
+          "stop",
+          67.62,
+          67.92
+        ],
+        [
+          "laughing.",
+          67.92,
+          68.32
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "sad_tears",
+      "start": 84.1,
+      "end": 85.22,
+      "words": [
+        [
+          "You",
+          84.1,
+          84.24
+        ],
+        [
+          "thought",
+          84.24,
+          84.44
+        ],
+        [
+          "I",
+          84.44,
+          84.62
+        ],
+        [
+          "liked",
+          84.62,
+          84.86
+        ],
+        [
+          "the",
+          84.86,
+          85.04
+        ],
+        [
+          "rain?",
+          85.04,
+          85.22
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "sad_tears",
+      "start": 85.92,
+      "end": 87.74,
+      "words": [
+        [
+          "My",
+          85.92,
+          86.48
+        ],
+        [
+          "left",
+          86.48,
+          86.64
+        ],
+        [
+          "shoulder",
+          86.64,
+          86.94
+        ],
+        [
+          "was",
+          86.94,
+          87.16
+        ],
+        [
+          "always",
+          87.16,
+          87.52
+        ],
+        [
+          "freezing.",
+          87.52,
+          87.74
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "sad_tears",
+      "start": 88.64,
+      "end": 90.1,
+      "words": [
+        [
+          "I",
+          88.64,
+          88.88
+        ],
+        [
+          "just",
+          88.88,
+          89.06
+        ],
+        [
+          "liked",
+          89.06,
+          89.26
+        ],
+        [
+          "keeping",
+          89.26,
+          89.58
+        ],
+        [
+          "yours",
+          89.58,
+          89.86
+        ],
+        [
+          "dry.",
+          89.86,
+          90.1
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "sad_tears",
+      "start": 90.9,
+      "end": 92.4,
+      "words": [
+        [
+          "You",
+          90.9,
+          91.42
+        ],
+        [
+          "thought",
+          91.42,
+          91.6
+        ],
+        [
+          "I",
+          91.6,
+          91.72
+        ],
+        [
+          "liked",
+          91.72,
+          91.94
+        ],
+        [
+          "burnt",
+          91.94,
+          92.1
+        ],
+        [
+          "toast?",
+          92.1,
+          92.4
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "sad_tears",
+      "start": 93.22,
+      "end": 93.54,
+      "words": [
+        [
+          "No.",
+          93.22,
+          93.54
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "sad_tears",
+      "start": 94.24,
+      "end": 96.06,
+      "words": [
+        [
+          "You",
+          94.24,
+          94.46
+        ],
+        [
+          "just",
+          94.46,
+          94.6
+        ],
+        [
+          "smiled",
+          94.6,
+          94.88
+        ],
+        [
+          "bigger",
+          94.88,
+          95.22
+        ],
+        [
+          "with",
+          95.22,
+          95.46
+        ],
+        [
+          "the",
+          95.46,
+          95.6
+        ],
+        [
+          "warm",
+          95.6,
+          95.78
+        ],
+        [
+          "half.",
+          95.78,
+          96.06
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "sad_tears",
+      "start": 97.08,
+      "end": 99.8,
+      "words": [
+        [
+          "And",
+          97.08,
+          97.44
+        ],
+        [
+          "I",
+          97.44,
+          97.54
+        ],
+        [
+          "walked",
+          97.54,
+          97.74
+        ],
+        [
+          "three",
+          97.74,
+          98.06
+        ],
+        [
+          "steps",
+          98.06,
+          98.36
+        ],
+        [
+          "behind",
+          98.36,
+          98.7
+        ],
+        [
+          "you",
+          98.7,
+          98.94
+        ],
+        [
+          "for",
+          98.94,
+          99.1
+        ],
+        [
+          "eight",
+          99.1,
+          99.4
+        ],
+        [
+          "years.",
+          99.4,
+          99.8
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "sad_tears",
+      "start": 100.7,
+      "end": 102.26,
+      "words": [
+        [
+          "Because",
+          100.7,
+          101.08
+        ],
+        [
+          "if",
+          101.08,
+          101.22
+        ],
+        [
+          "I",
+          101.22,
+          101.34
+        ],
+        [
+          "walked",
+          101.34,
+          101.52
+        ],
+        [
+          "beside",
+          101.52,
+          101.8
+        ],
+        [
+          "you,",
+          101.8,
+          102.26
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "sad_tears",
+      "start": 102.52,
+      "end": 104.62,
+      "words": [
+        [
+          "you'd",
+          102.52,
+          103.12
+        ],
+        [
+          "see",
+          103.12,
+          103.26
+        ],
+        [
+          "me",
+          103.26,
+          103.42
+        ],
+        [
+          "blushing",
+          103.42,
+          103.7
+        ],
+        [
+          "every",
+          103.7,
+          104.0
+        ],
+        [
+          "time",
+          104.0,
+          104.26
+        ],
+        [
+          "you",
+          104.26,
+          104.42
+        ],
+        [
+          "laughed.",
+          104.42,
+          104.62
+        ]
+      ]
+    },
+    {
+      "speaker": "maya",
+      "restExpr": "shocked",
+      "start": 134.78,
+      "end": 136.38,
+      "words": [
+        [
+          "Why",
+          134.78,
+          135.28
+        ],
+        [
+          "are",
+          135.28,
+          135.4
+        ],
+        [
+          "you",
+          135.4,
+          135.54
+        ],
+        [
+          "soaking",
+          135.54,
+          135.84
+        ],
+        [
+          "wet?",
+          135.84,
+          136.38
+        ]
+      ]
+    },
+    {
+      "speaker": "leo_dialogue",
+      "restExpr": "smile",
+      "start": 142.71,
+      "end": 143.87,
+      "words": [
+        [
+          "My",
+          142.71,
+          142.85
+        ],
+        [
+          "turn",
+          142.85,
+          143.03
+        ],
+        [
+          "to",
+          143.03,
+          143.15
+        ],
+        [
+          "catch",
+          143.15,
+          143.31
+        ],
+        [
+          "you",
+          143.31,
+          143.51
+        ],
+        [
+          "if",
+          143.51,
+          143.61
+        ],
+        [
+          "you",
+          143.61,
+          143.71
+        ],
+        [
+          "trip.",
+          143.71,
+          143.87
+        ]
+      ]
+    }
+  ]
+}

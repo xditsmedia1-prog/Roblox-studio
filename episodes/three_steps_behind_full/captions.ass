@@ -1,0 +1,138 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: StoryMain,Segoe UI,60,&H00F2F0EC,&H0038D8FF,&H000E0C10,&H80000000,-1,0,0,0,100,100,0.6,0,1,4.8,2.0,2,84,84,641,1
+Style: StoryDodge,Segoe UI,60,&H00F2F0EC,&H0038D8FF,&H000E0C10,&H80000000,-1,0,0,0,100,100,0.6,0,1,4.8,2.0,8,84,84,538,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.08,StoryMain,,0,0,0,,{\fad(60,90)}My best friend {\c&H0038D8FF&}Maya{\c&H00F2F0EC&}
+Dialogue: 0,0:00:01.00,0:00:02.62,StoryMain,,0,0,0,,{\fad(60,90)}never walked beside me.
+Dialogue: 0,0:00:02.90,0:00:04.12,StoryMain,,0,0,0,,{\fad(60,90)}She always walked three
+Dialogue: 0,0:00:04.04,0:00:04.80,StoryMain,,0,0,0,,{\fad(60,90)}steps behind.
+Dialogue: 0,0:00:05.52,0:00:06.36,StoryMain,,0,0,0,,{\fad(60,90)}Whenever it {\c&H0038D8FF&}rain{\c&H00F2F0EC&}ed,
+Dialogue: 0,0:00:06.52,0:00:07.26,StoryMain,,0,0,0,,{\fad(60,90)}she tilted her {\c&H0038D8FF&}yellow{\c&H00F2F0EC&}
+Dialogue: 0,0:00:07.18,0:00:08.40,StoryMain,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}umbrella{\c&H00F2F0EC&} over my shoulder
+Dialogue: 0,0:00:08.32,0:00:09.36,StoryMain,,0,0,0,,{\fad(60,90)}and let her own
+Dialogue: 0,0:00:09.28,0:00:10.14,StoryMain,,0,0,0,,{\fad(60,90)}sleeve soak.
+Dialogue: 0,0:00:10.88,0:00:12.00,StoryMain,,0,0,0,,{\fad(60,90)}I like the {\c&H0038D8FF&}rain{\c&H00F2F0EC&}.
+Dialogue: 0,0:00:12.68,0:00:13.48,StoryMain,,0,0,0,,{\fad(60,90)}At lunch,
+Dialogue: 0,0:00:13.40,0:00:14.60,StoryMain,,0,0,0,,{\fad(60,90)}she always took the
+Dialogue: 0,0:00:14.52,0:00:15.62,StoryMain,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}burnt{\c&H00F2F0EC&} {\c&H0038D8FF&}toast{\c&H00F2F0EC&} and slid
+Dialogue: 0,0:00:15.54,0:00:16.32,StoryMain,,0,0,0,,{\fad(60,90)}me the {\c&H0038D8FF&}warm{\c&H00F2F0EC&} half.
+Dialogue: 0,0:00:16.24,0:00:18.24,StoryMain,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}Burnt{\c&H00F2F0EC&} tastes crunchier.
+Dialogue: 0,0:00:18.82,0:00:20.46,StoryMain,,0,0,0,,{\fad(60,90)}Even inside {\c&H0038D8FF&}photo{\c&H00F2F0EC&} booths,
+Dialogue: 0,0:00:20.38,0:00:21.18,StoryMain,,0,0,0,,{\fad(60,90)}she stood half a
+Dialogue: 0,0:00:21.10,0:00:21.66,StoryMain,,0,0,0,,{\fad(60,90)}step back,
+Dialogue: 0,0:00:21.90,0:00:23.16,StoryMain,,0,0,0,,{\fad(60,90)}staring at me instead
+Dialogue: 0,0:00:23.08,0:00:23.68,StoryMain,,0,0,0,,{\fad(60,90)}of the camera.
+Dialogue: 0,0:00:24.22,0:00:25.34,StoryMain,,0,0,0,,{\fad(60,90)}For {\c&H0038D8FF&}eight{\c&H00F2F0EC&} years,
+Dialogue: 0,0:00:25.26,0:00:26.10,StoryMain,,0,0,0,,{\fad(60,90)}I thought that was
+Dialogue: 0,0:00:26.02,0:00:27.02,StoryMain,,0,0,0,,{\fad(60,90)}just {\c&H0038D8FF&}Maya{\c&H00F2F0EC&} being weird.
+Dialogue: 0,0:00:27.86,0:00:29.38,StoryMain,,0,0,0,,{\fad(60,90)}One Tuesday senior year,
+Dialogue: 0,0:00:29.44,0:00:30.78,StoryMain,,0,0,0,,{\fad(60,90)}I finally teased her
+Dialogue: 0,0:00:30.70,0:00:31.14,StoryMain,,0,0,0,,{\fad(60,90)}about it.
+Dialogue: 0,0:00:31.66,0:00:32.18,StoryMain,,0,0,0,,{\fad(60,90)}Why do you always
+Dialogue: 0,0:00:32.10,0:00:33.00,StoryMain,,0,0,0,,{\fad(60,90)}stay three steps
+Dialogue: 0,0:00:32.92,0:00:33.56,StoryMain,,0,0,0,,{\fad(60,90)}behind me?
+Dialogue: 0,0:00:34.22,0:00:35.26,StoryMain,,0,0,0,,{\fad(60,90)}She tucked a folded
+Dialogue: 0,0:00:35.18,0:00:36.26,StoryMain,,0,0,0,,{\fad(60,90)}paper s{\c&H0038D8FF&}trip{\c&H00F2F0EC&} into her
+Dialogue: 0,0:00:36.18,0:00:37.24,StoryMain,,0,0,0,,{\fad(60,90)}pocket and smiled.
+Dialogue: 0,0:00:38.18,0:00:38.94,StoryMain,,0,0,0,,{\fad(60,90)}So I can {\c&H0038D8FF&}catch{\c&H00F2F0EC&}
+Dialogue: 0,0:00:38.86,0:00:39.52,StoryMain,,0,0,0,,{\fad(60,90)}you if you {\c&H0038D8FF&}trip{\c&H00F2F0EC&}.
+Dialogue: 0,0:00:40.10,0:00:40.92,StoryMain,,0,0,0,,{\fad(60,90)}The night before I
+Dialogue: 0,0:00:40.84,0:00:41.50,StoryMain,,0,0,0,,{\fad(60,90)}left for college,
+Dialogue: 0,0:00:41.50,0:00:42.30,StoryMain,,0,0,0,,{\fad(60,90)}I wanted to tell
+Dialogue: 0,0:00:42.22,0:00:43.14,StoryMain,,0,0,0,,{\fad(60,90)}her everything.
+Dialogue: 0,0:00:43.72,0:00:44.32,StoryMain,,0,0,0,,{\fad(60,90)}I asked her to
+Dialogue: 0,0:00:44.24,0:00:44.76,StoryMain,,0,0,0,,{\fad(60,90)}meet me at our
+Dialogue: 0,0:00:44.68,0:00:45.56,StoryMain,,0,0,0,,{\fad(60,90)}old bus stop at
+Dialogue: 0,0:00:45.48,0:00:46.40,StoryMain,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}eight{\c&H00F2F0EC&}.
+Dialogue: 0,0:00:46.32,0:00:47.10,StoryMain,,0,0,0,,{\fad(60,90)}It poured.
+Dialogue: 0,0:00:48.10,0:00:49.00,StoryMain,,0,0,0,,{\fad(60,90)}I stood there holding
+Dialogue: 0,0:00:48.92,0:00:50.28,StoryMain,,0,0,0,,{\fad(60,90)}two hot chocolates.
+Dialogue: 0,0:00:50.90,0:00:51.74,StoryMain,,0,0,0,,{\fad(60,90)}At 8:12,
+Dialogue: 0,0:00:51.66,0:00:53.14,StoryMain,,0,0,0,,{\fad(60,90)}footsteps splashed up behind
+Dialogue: 0,0:00:53.06,0:00:53.41,StoryMain,,0,0,0,,{\fad(60,90)}me.
+Dialogue: 0,0:00:53.96,0:00:55.00,StoryMain,,0,0,0,,{\fad(60,90)}I spun around grinning.
+Dialogue: 0,0:00:55.64,0:00:56.42,StoryMain,,0,0,0,,{\fad(60,90)}It wasn't {\c&H0038D8FF&}Maya{\c&H00F2F0EC&}.
+Dialogue: 0,0:00:57.02,0:00:57.80,StoryMain,,0,0,0,,{\fad(60,90)}It was her little
+Dialogue: 0,0:00:57.72,0:00:58.18,StoryMain,,0,0,0,,{\fad(60,90)}sister,
+Dialogue: 0,0:00:58.10,0:00:59.06,StoryMain,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}crying{\c&H00F2F0EC&},
+Dialogue: 0,0:00:59.56,0:01:01.02,StoryMain,,0,0,0,,{\fad(60,90)}holding {\c&H0038D8FF&}Maya{\c&H00F2F0EC&}'s {\c&H0038D8FF&}yellow{\c&H00F2F0EC&} {\c&H0038D8FF&}umbrella{\c&H00F2F0EC&}
+Dialogue: 0,0:01:00.94,0:01:02.24,StoryMain,,0,0,0,,{\fad(60,90)}and a {\c&H0038D8FF&}soaked{\c&H00F2F0EC&} {\c&H0038D8FF&}envelope{\c&H00F2F0EC&}.
+Dialogue: 0,0:01:02.86,0:01:03.84,StoryMain,,0,0,0,,{\fad(60,90)}She left for the
+Dialogue: 0,0:01:03.76,0:01:05.16,StoryMain,,0,0,0,,{\fad(60,90)}airport an hour ago.
+Dialogue: 0,0:01:05.44,0:01:06.78,StoryMain,,0,0,0,,{\fad(60,90)}She said don't open
+Dialogue: 0,0:01:06.70,0:01:07.70,StoryMain,,0,0,0,,{\fad(60,90)}this until you
+Dialogue: 0,0:01:07.62,0:01:08.40,StoryMain,,0,0,0,,{\fad(60,90)}stop laughing.
+Dialogue: 0,0:01:09.34,0:01:10.74,StoryDodge,,0,0,0,,{\fad(60,90)}I tore open {\c&H0038D8FF&}Maya{\c&H00F2F0EC&}'s
+Dialogue: 0,0:01:10.66,0:01:12.42,StoryDodge,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}rain{\c&H00F2F0EC&}-{\c&H0038D8FF&}soaked{\c&H00F2F0EC&} {\c&H0038D8FF&}envelope{\c&H00F2F0EC&} right under
+Dialogue: 0,0:01:12.34,0:01:13.18,StoryDodge,,0,0,0,,{\fad(60,90)}the bus stop lamp.
+Dialogue: 0,0:01:13.66,0:01:16.00,StoryDodge,,0,0,0,,{\fad(60,90)}Inside were {\c&H0038D8FF&}14{\c&H00F2F0EC&} {\c&H0038D8FF&}photo{\c&H00F2F0EC&}
+Dialogue: 0,0:01:15.92,0:01:17.06,StoryDodge,,0,0,0,,{\fad(60,90)}booth s{\c&H0038D8FF&}trip{\c&H00F2F0EC&}s from age
+Dialogue: 0,0:01:16.98,0:01:18.14,StoryDodge,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}10{\c&H00F2F0EC&} to {\c&H0038D8FF&}18{\c&H00F2F0EC&}.
+Dialogue: 0,0:01:19.04,0:01:19.54,StoryDodge,,0,0,0,,{\fad(60,90)}And taped to the
+Dialogue: 0,0:01:19.46,0:01:20.60,StoryDodge,,0,0,0,,{\fad(60,90)}very last s{\c&H0038D8FF&}trip{\c&H00F2F0EC&} was
+Dialogue: 0,0:01:20.52,0:01:21.60,StoryDodge,,0,0,0,,{\fad(60,90)}a folded {\c&H0038D8FF&}yellow{\c&H00F2F0EC&} note.
+Dialogue: 0,0:01:22.08,0:01:23.08,StoryMain,,0,0,0,,{\fad(60,90)}My hands shook as
+Dialogue: 0,0:01:23.00,0:01:23.52,StoryMain,,0,0,0,,{\fad(60,90)}I read it.
+Dialogue: 0,0:01:24.10,0:01:24.94,StoryMain,,0,0,0,,{\fad(60,90)}You thought I liked
+Dialogue: 0,0:01:24.86,0:01:25.30,StoryMain,,0,0,0,,{\fad(60,90)}the {\c&H0038D8FF&}rain{\c&H00F2F0EC&}?
+Dialogue: 0,0:01:25.92,0:01:27.24,StoryMain,,0,0,0,,{\fad(60,90)}My left shoulder was
+Dialogue: 0,0:01:27.16,0:01:27.82,StoryMain,,0,0,0,,{\fad(60,90)}always {\c&H0038D8FF&}freezing{\c&H00F2F0EC&}.
+Dialogue: 0,0:01:28.64,0:01:29.66,StoryMain,,0,0,0,,{\fad(60,90)}I just liked keeping
+Dialogue: 0,0:01:29.58,0:01:30.18,StoryMain,,0,0,0,,{\fad(60,90)}yours {\c&H0038D8FF&}dry{\c&H00F2F0EC&}.
+Dialogue: 0,0:01:30.90,0:01:32.02,StoryMain,,0,0,0,,{\fad(60,90)}You thought I liked
+Dialogue: 0,0:01:31.94,0:01:32.48,StoryMain,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}burnt{\c&H00F2F0EC&} {\c&H0038D8FF&}toast{\c&H00F2F0EC&}?
+Dialogue: 0,0:01:33.22,0:01:33.62,StoryMain,,0,0,0,,{\fad(60,90)}No.
+Dialogue: 0,0:01:34.24,0:01:35.30,StoryMain,,0,0,0,,{\fad(60,90)}You just smiled bigger
+Dialogue: 0,0:01:35.22,0:01:36.14,StoryMain,,0,0,0,,{\fad(60,90)}with the {\c&H0038D8FF&}warm{\c&H00F2F0EC&} half.
+Dialogue: 0,0:01:37.08,0:01:38.14,StoryMain,,0,0,0,,{\fad(60,90)}And I walked three
+Dialogue: 0,0:01:38.06,0:01:39.18,StoryMain,,0,0,0,,{\fad(60,90)}steps behind you for
+Dialogue: 0,0:01:39.10,0:01:39.88,StoryMain,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}eight{\c&H00F2F0EC&} years.
+Dialogue: 0,0:01:40.70,0:01:41.60,StoryMain,,0,0,0,,{\fad(60,90)}Because if I walked
+Dialogue: 0,0:01:41.52,0:01:42.34,StoryMain,,0,0,0,,{\fad(60,90)}beside you,
+Dialogue: 0,0:01:42.52,0:01:43.78,StoryMain,,0,0,0,,{\fad(60,90)}you'd see me {\c&H0038D8FF&}blushing{\c&H00F2F0EC&}
+Dialogue: 0,0:01:43.70,0:01:44.70,StoryMain,,0,0,0,,{\fad(60,90)}every time you {\c&H0038D8FF&}laughed{\c&H00F2F0EC&}.
+Dialogue: 0,0:01:45.27,0:01:45.89,StoryDodge,,0,0,0,,{\fad(60,90)}At the bottom,
+Dialogue: 0,0:01:46.11,0:01:47.49,StoryDodge,,0,0,0,,{\fad(60,90)}one stamped line stared
+Dialogue: 0,0:01:47.41,0:01:48.02,StoryDodge,,0,0,0,,{\fad(60,90)}back at me.
+Dialogue: 0,0:01:48.71,0:01:49.15,StoryDodge,,0,0,0,,{\fad(60,90)}Flight {\c&H0038D8FF&}412{\c&H00F2F0EC&},
+Dialogue: 0,0:01:49.71,0:01:50.22,StoryDodge,,0,0,0,,{\fad(60,90)}Gate {\c&H0038D8FF&}6{\c&H00F2F0EC&},
+Dialogue: 0,0:01:50.47,0:01:51.32,StoryDodge,,0,0,0,,{\fad(60,90)}boarding {\c&H0038D8FF&}9:05{\c&H00F2F0EC&}.
+Dialogue: 0,0:01:52.07,0:01:52.75,StoryDodge,,0,0,0,,{\fad(60,90)}I checked my
+Dialogue: 0,0:01:52.67,0:01:53.02,StoryDodge,,0,0,0,,{\fad(60,90)}phone.
+Dialogue: 0,0:01:53.31,0:01:53.99,StoryDodge,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}8:24{\c&H00F2F0EC&}.
+Dialogue: 0,0:01:54.61,0:01:55.22,StoryMain,,0,0,0,,{\fad(60,90)}I didn't think.
+Dialogue: 0,0:01:55.31,0:01:56.05,StoryMain,,0,0,0,,{\fad(60,90)}I grabbed her {\c&H0038D8FF&}yellow{\c&H00F2F0EC&}
+Dialogue: 0,0:01:55.97,0:01:57.45,StoryMain,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}umbrella{\c&H00F2F0EC&} and sprinted through
+Dialogue: 0,0:01:57.37,0:01:57.72,StoryMain,,0,0,0,,{\fad(60,90)}the {\c&H0038D8FF&}rain{\c&H00F2F0EC&}.
+Dialogue: 0,0:01:58.57,0:01:59.22,StoryMain,,0,0,0,,{\fad(60,90)}At {\c&H0038D8FF&}8:58{\c&H00F2F0EC&},
+Dialogue: 0,0:01:59.31,0:02:00.09,StoryMain,,0,0,0,,{\fad(60,90)}I reached the terminal
+Dialogue: 0,0:02:00.01,0:02:00.39,StoryMain,,0,0,0,,{\fad(60,90)}{\c&H0038D8FF&}glass{\c&H00F2F0EC&},
+Dialogue: 0,0:02:00.57,0:02:01.49,StoryMain,,0,0,0,,{\fad(60,90)}completely {\c&H0038D8FF&}soaked{\c&H00F2F0EC&}.
+Dialogue: 0,0:02:02.40,0:02:03.42,StoryMain,,0,0,0,,{\fad(60,90)}She was sitting right
+Dialogue: 0,0:02:03.34,0:02:04.54,StoryMain,,0,0,0,,{\fad(60,90)}inside with her suitcase,
+Dialogue: 0,0:02:04.94,0:02:05.78,StoryMain,,0,0,0,,{\fad(60,90)}staring at the floor.
+Dialogue: 0,0:02:07.04,0:02:07.74,StoryMain,,0,0,0,,{\fad(60,90)}I tapped the {\c&H0038D8FF&}glass{\c&H00F2F0EC&}
+Dialogue: 0,0:02:07.66,0:02:08.01,StoryMain,,0,0,0,,{\fad(60,90)}twice.
+Dialogue: 0,0:02:09.10,0:02:09.84,StoryMain,,0,0,0,,{\fad(60,90)}She looked up,
+Dialogue: 0,0:02:10.10,0:02:11.20,StoryMain,,0,0,0,,{\fad(60,90)}dropped her {\c&H0038D8FF&}earbuds{\c&H00F2F0EC&},
+Dialogue: 0,0:02:11.44,0:02:12.58,StoryMain,,0,0,0,,{\fad(60,90)}and pushed straight back
+Dialogue: 0,0:02:12.50,0:02:13.50,StoryMain,,0,0,0,,{\fad(60,90)}through the automatic doors
+Dialogue: 0,0:02:13.42,0:02:14.12,StoryMain,,0,0,0,,{\fad(60,90)}into the {\c&H0038D8FF&}rain{\c&H00F2F0EC&}.
+Dialogue: 0,0:02:14.78,0:02:15.62,StoryMain,,0,0,0,,{\fad(60,90)}Why are you
+Dialogue: 0,0:02:15.54,0:02:16.46,StoryMain,,0,0,0,,{\fad(60,90)}soaking wet?
+Dialogue: 0,0:02:17.24,0:02:18.24,StoryMain,,0,0,0,,{\fad(60,90)}I stepped three paces
+Dialogue: 0,0:02:18.16,0:02:19.44,StoryMain,,0,0,0,,{\fad(60,90)}behind her and tilted
+Dialogue: 0,0:02:19.36,0:02:20.66,StoryMain,,0,0,0,,{\fad(60,90)}the {\c&H0038D8FF&}yellow{\c&H00F2F0EC&} {\c&H0038D8FF&}umbrella{\c&H00F2F0EC&} over
+Dialogue: 0,0:02:20.58,0:02:21.10,StoryMain,,0,0,0,,{\fad(60,90)}her shoulder.
+Dialogue: 0,0:02:22.71,0:02:23.39,StoryMain,,0,0,0,,{\fad(60,90)}My {\c&H0038D8FF&}turn{\c&H00F2F0EC&} to {\c&H0038D8FF&}catch{\c&H00F2F0EC&}
+Dialogue: 0,0:02:23.31,0:02:23.95,StoryMain,,0,0,0,,{\fad(60,90)}you if you {\c&H0038D8FF&}trip{\c&H00F2F0EC&}.

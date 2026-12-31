@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "id": "photo_booth_flash_click",
+      "file": "audio/sfx/photo_flash_click.ogg",
+      "time": 19.55,
+      "volume": 0.24,
+      "note": "Photo booth flash strobe click"
+    },
+    {
+      "id": "bus_stop_rain_splash",
+      "file": "audio/sfx/bus_stop_rain_splash.wav",
+      "time": 51.66,
+      "volume": 0.26,
+      "note": "Sister footsteps splashing at bus stop"
+    },
+    {
+      "id": "envelope_paper_rustle",
+      "file": "audio/sfx/envelope_rustle.ogg",
+      "time": 69.46,
+      "volume": 0.28,
+      "note": "Tearing open Maya's soaked envelope"
+    },
+    {
+      "id": "airport_glass_knock_1",
+      "file": "audio/sfx/glass_knock.ogg",
+      "time": 127.49,
+      "volume": 0.3,
+      "note": "First knock on airport terminal glass"
+    },
+    {
+      "id": "airport_glass_knock_2",
+      "file": "audio/sfx/glass_knock.ogg",
+      "time": 127.73,
+      "volume": 0.28,
+      "note": "Second knock on airport terminal glass"
+    },
+    {
+      "id": "airport_door_whoosh",
+      "file": "audio/sfx/airport_door_whoosh.ogg",
+      "time": 132.86,
+      "volume": 0.25,
+      "note": "Airport automatic sliding glass doors opening"
+    }
+  ]
+}
