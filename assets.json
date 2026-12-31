@@ -18,6 +18,28 @@
       "tool": "generation_image",
       "status": "succeeded_visually_rejected",
       "reason": "Generated off-topic text 'FLOOD ESCAPE WATER LEVEL RISING!'; replaced locally with cafe_poster_final.png (0 credits)"
+    },
+    "tsb_photo_strip_collage_deleted": {
+      "job_id": "423a9475-a3f0-4d17-be81-8f0c36b005cf",
+      "request_id": "rsv-tsb-photostrip-v1",
+      "status": "deleted_moderation_safety",
+      "reason": "Auto-flagged by Roblox moderation (Asset ID 113813634950298, Dating warning due to hugging frame 4). Local file deleted; PhotoStripFan rebuilt with 100% native Roblox SurfaceGui vector frames (0 uploads)."
+    },
+    "tsb_yellow_note_native": {
+      "status": "replaced_with_native_surfacegui",
+      "reason": "Built with 100% native Roblox SurfaceGui lined paper Frame + TextLabel (no hearts, 0 uploads, 0 moderation risk)."
+    },
+    "tsb_cafe_wall_menu_art": {
+      "request_id": "rsv-tsb-cafemenu-v1",
+      "status": "safe_non_avatar_env_texture",
+      "local_file": "assets/cafe_wall_menu_art.png",
+      "notes": "Verified zero avatars, zero hearts, zero personal info/links."
+    },
+    "tsb_school_bulletin_collage_native": {
+      "request_id": "rsv-tsb-schoolboard-v1",
+      "status": "local_only_using_native_surfacegui_for_safety",
+      "local_file": "assets/school_bulletin_collage.png",
+      "notes": "Skipped cloud upload to avoid false positives from tiny polaroid people; SchoolHallway bulletin board built richly with native SurfaceGui flyers (SENIOR YEAR, SOCCER CLUB, MUSIC CLUB, SPRING CONCERT, zero avatars/hearts)."
     }
   },
   "faces": {
