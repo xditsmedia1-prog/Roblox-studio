@@ -1,0 +1,6 @@
+audit_stills/
+episodes/*/raw*
+*.mp4
+*.mp3
+*.wav
+*.rbxl

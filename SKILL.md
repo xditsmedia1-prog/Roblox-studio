@@ -13,7 +13,8 @@ Standalone workspace: `D:\blender\roblox-story-vault\`
 1. **0-Credit Route B First (ForgeGUI Override):**
    - Never call ForgeGUI credit-spending tools by default.
    - Use **free native Roblox Studio MCP tools** (`search_asset` / `insert_asset` with **ALL `Script`/`LocalScript`/`ModuleScript` descendants stripped**, `generate_procedural_model`, `generate_material`, `generate_animation`, `upload_image`) + free Roblox catalog shirts/pants/hair + **`DrawFacePlus.lua`** (code-drawn expressions + auto-blink).
-   - Only propose ForgeGUI for a unique hero plot prop or thumbnail **after** getting explicit user approval + a written credit quote.
+   - **Never call ForgeGUI `generation_model_3d` on the free plan (`paid_generation_required`)** — always use **0-credit Roblox Studio native `generate_mesh`** for 3D props and reserve ForgeGUI strictly for `generation_image` (face sheets / key decals / thumbnails) after explicit user approval + a written credit quote.
+   - **Token / Capture Budget:** Cap `screen_capture` to **0 calls during routine tweaks** and max **1–2 final checks** when building a brand-new set; verify animation and framing directly in Studio Play Mode.
 2. **Deterministic Timeline Architecture:**
    - Everything is a pure function of voiceover time `t` inside `StarterPlayer.StarterPlayerScripts.StoryDirector`.
    - Every shot's `enter()` sets **all** of its own state (`ActiveWorld`, `StylePreset`, visible actors, poses, face emotions, prop states, DOF) so `CineStartAt` partial re-records always match.

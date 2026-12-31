@@ -58,7 +58,12 @@ for _, m in ipairs(castF:GetChildren()) do
 	end
 end
 
+local SHOW_GUIDES = workspace:GetAttribute("ShowVerticalGuides")
+if SHOW_GUIDES == nil then SHOW_GUIDES = true end
+if COUNTDOWN > 0 then SHOW_GUIDES = false end -- Auto-hide guides on real recording takes
+
 pcall(function() StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.All, false) end)
+task.delay(0.25, function() pcall(function() StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.All, false) end) end)
 local char = player.Character or player.CharacterAdded:Wait()
 char:WaitForChild("HumanoidRootPart").Anchored = true
 char:PivotTo(CFrame.new(0, -400, 400))
@@ -343,6 +348,23 @@ local cst = Instance.new("UIStroke"); cst.Thickness = 3.5; cst.Parent = cap
 local black = Instance.new("Frame"); black.Size = UDim2.fromScale(1, 1); black.BackgroundColor3 = Color3.new(0, 0, 0); black.BorderSizePixel = 0; black.Visible = false; black.Parent = gui
 local cd = Instance.new("TextLabel"); cd.Size = UDim2.fromScale(1, 0.25); cd.Position = UDim2.fromScale(0, 0.375); cd.BackgroundTransparency = 1; cd.Font = Enum.Font.GothamBlack
 cd.TextScaled = true; cd.TextColor3 = Color3.new(1, 1, 1); cd.Text = ""; cd.Parent = black
+
+-- Toggleable centre 9:16 crop guide bars (visible in preview when ShowVerticalGuides=true & Countdown==0)
+local guideGui = Instance.new("ScreenGui"); guideGui.Name = "VerticalGuides9x16"; guideGui.IgnoreGuiInset = true; guideGui.ResetOnSpawn = false; guideGui.DisplayOrder = 50; guideGui.Enabled = SHOW_GUIDES; guideGui.Parent = player.PlayerGui
+local barL = Instance.new("Frame"); barL.Name = "LeftBar"; barL.BackgroundColor3 = Color3.new(0, 0, 0); barL.BackgroundTransparency = 0.42; barL.BorderSizePixel = 0; barL.AnchorPoint = Vector2.new(0, 0); barL.Position = UDim2.fromScale(0, 0); barL.Parent = guideGui
+local barR = Instance.new("Frame"); barR.Name = "RightBar"; barR.BackgroundColor3 = Color3.new(0, 0, 0); barR.BackgroundTransparency = 0.42; barR.BorderSizePixel = 0; barR.AnchorPoint = Vector2.new(1, 0); barR.Position = UDim2.fromScale(1, 0); barR.Parent = guideGui
+local lineL = Instance.new("Frame"); lineL.Size = UDim2.new(0, 1, 1, 0); lineL.AnchorPoint = Vector2.new(1, 0); lineL.Position = UDim2.fromScale(1, 0); lineL.BackgroundColor3 = Color3.new(1, 1, 1); lineL.BackgroundTransparency = 0.55; lineL.BorderSizePixel = 0; lineL.Parent = barL
+local lineR = Instance.new("Frame"); lineR.Size = UDim2.new(0, 1, 1, 0); lineR.AnchorPoint = Vector2.new(0, 0); lineR.Position = UDim2.fromScale(0, 0); lineR.BackgroundColor3 = Color3.new(1, 1, 1); lineR.BackgroundTransparency = 0.55; lineR.BorderSizePixel = 0; lineR.Parent = barR
+local function updateGuides()
+	local sz = guideGui.AbsoluteSize
+	if sz.X <= 0 or sz.Y <= 0 then return end
+	local cropW = math.floor(sz.Y * (9 / 16))
+	local sideW = math.max(0, math.floor((sz.X - cropW) / 2))
+	barL.Size = UDim2.fromOffset(sideW, sz.Y)
+	barR.Size = UDim2.fromOffset(sideW, sz.Y)
+end
+guideGui:GetPropertyChangedSignal("AbsoluteSize"):Connect(updateGuides)
+updateGuides()
 
 local capsMod = ReplicatedStorage:FindFirstChild("CineCaps")
 local CAPS = capsMod and require(capsMod) or {}
