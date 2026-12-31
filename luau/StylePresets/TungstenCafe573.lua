@@ -10,7 +10,7 @@ return {
 	outdoorAmbient = Color3.fromRGB(38, 52, 78),
 	colorShiftTop = Color3.fromRGB(255, 190, 120),
 	colorShiftBottom = Color3.fromRGB(32, 48, 80),
-	exposureCompensation = 0.1,
+	exposureCompensation = 0.05,
 	shadowSoftness = 0.35,
 	atmosphere = {
 		Density = 0.28,

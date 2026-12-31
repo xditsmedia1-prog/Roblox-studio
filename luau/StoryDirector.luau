@@ -39,8 +39,21 @@ local castF = workspace:WaitForChild("Cast")
 local worldsBank = ReplicatedStorage:FindFirstChild("Worlds")
 
 local C = {}
+for _, name in ipairs({"Actor_Leo", "Actor_Maya"}) do
+	local m = castF:WaitForChild(name, 10)
+	if m then
+		m:WaitForChild("Humanoid", 10)
+		m:WaitForChild("HumanoidRootPart", 10)
+		m:WaitForChild("FaceHead", 10)
+		C[m.Name] = m
+	end
+end
 for _, m in ipairs(castF:GetChildren()) do
-	if m:IsA("Model") then C[m.Name] = m end
+	if m:IsA("Model") and not C[m.Name] then
+		m:WaitForChild("Humanoid", 5)
+		m:WaitForChild("HumanoidRootPart", 5)
+		C[m.Name] = m
+	end
 end
 
 pcall(function() StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.All, false) end)
@@ -111,8 +124,9 @@ end
 
 local HIP = {}
 for n, m in pairs(C) do
-	local h = m:FindFirstChildOfClass("Humanoid")
-	HIP[n] = (h and h.HipHeight or 2) + (m.HumanoidRootPart.Size.Y / 2)
+	local h = m:WaitForChild("Humanoid", 5)
+	local r = m:WaitForChild("HumanoidRootPart", 5)
+	HIP[n] = (h and h.HipHeight or 2) + (r and r.Size.Y / 2 or 1)
 end
 local function yawTo(x, z, tx, tz) return math.deg(math.atan2(-(tx - x), -(tz - z))) end
 local function put(n, x, z, yaw, y, extra)
