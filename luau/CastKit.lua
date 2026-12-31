@@ -6,15 +6,23 @@ local Players = game:GetService("Players")
 local RS = game:GetService("ReplicatedStorage")
 local Kit = {}
 
--- Route B (0-credit default): leave empty to use ReplicatedStorage.DrawFacePlus.
--- Route A (optional approved ForgeGUI): populate rbxassetid strings here.
-Kit.Faces = {
-	-- smile = "rbxassetid://...", laugh = "...", sad = "...", scared = "...", determined = "...", shocked = "...",
-	-- blink = "...", shy_blush = "...", aged = "...", talk_open = "...",
-}
+-- Illustrated 512x512 face decals (FaceLibrary) take priority; DrawFacePlus is automatic fallback.
+Kit.Faces = {}
+do
+	local sm = RS:FindFirstChild("StoryModules")
+	local fl = (sm and sm:FindFirstChild("FaceLibrary")) or RS:FindFirstChild("FaceLibrary")
+	if fl and fl:IsA("ModuleScript") then
+		local ok, tbl = pcall(require, fl)
+		if ok and type(tbl) == "table" then
+			for k, v in pairs(tbl) do Kit.Faces[k] = v end
+		end
+	end
+end
 
 local function getFaceDrawer()
-	local m = RS:FindFirstChild("DrawFacePlus") or RS:FindFirstChild("DrawFace")
+	local sm = RS:FindFirstChild("StoryModules")
+	local m = (sm and (sm:FindFirstChild("DrawFacePlus") or sm:FindFirstChild("DrawFace")))
+		or RS:FindFirstChild("DrawFacePlus") or RS:FindFirstChild("DrawFace")
 	return m and require(m) or nil
 end
 

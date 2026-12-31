@@ -32,9 +32,11 @@ local COUNTDOWN = workspace:GetAttribute("Countdown") or 5
 local WEATHER_MODE = workspace:GetAttribute("WeatherMode") or "none"
 local END_T = 20.0 -- EDIT: set to voiceover length + ~0.8s
 
-local Kit = require(ReplicatedStorage:WaitForChild("CastKit"))
-local DrawFacePlus = ReplicatedStorage:FindFirstChild("DrawFacePlus") and require(ReplicatedStorage.DrawFacePlus)
-local PresetsFolder = ReplicatedStorage:FindFirstChild("StylePresets")
+local sm = ReplicatedStorage:FindFirstChild("StoryModules")
+local Kit = require((sm and sm:FindFirstChild("CastKit")) or ReplicatedStorage:WaitForChild("CastKit"))
+local DrawFacePlusMod = (sm and sm:FindFirstChild("DrawFacePlus")) or ReplicatedStorage:FindFirstChild("DrawFacePlus")
+local DrawFacePlus = DrawFacePlusMod and require(DrawFacePlusMod)
+local PresetsFolder = (sm and sm:FindFirstChild("StylePresets")) or ReplicatedStorage:FindFirstChild("StylePresets")
 local castF = workspace:WaitForChild("Cast")
 local worldsBank = ReplicatedStorage:FindFirstChild("Worlds")
 
@@ -216,8 +218,28 @@ local function setDOF(on, focus, radius, farIntensity)
 	dof.Enabled = on
 	if on then
 		dof.FocusDistance = focus or 10
-		dof.InFocusRadius = radius or 4
-		dof.FarIntensity = farIntensity or 0.35
+		dof.InFocusRadius = radius or 6
+		dof.FarIntensity = farIntensity or 0.45
+	end
+end
+
+-- Optical close-up DoF locked continuously onto an actor's FaceHead distance
+local function focusOnActor(actorName, radius, farIntensity)
+	if not C[actorName] or not C[actorName]:FindFirstChild("FaceHead") then return end
+	local dist = (cam.CFrame.Position - headPos(actorName)).Magnitude
+	setDOF(true, dist, radius or 6, farIntensity or 0.45)
+end
+
+-- Toggle handheld/shoulder prop visibility (e.g. hide YellowUmbrella inside cafe scenes)
+local function setPropVisible(actorName, propName, visible)
+	local m = C[actorName]
+	if not m then return end
+	local prop = m:FindFirstChild(propName)
+	if not prop then return end
+	for _, d in ipairs(prop:GetDescendants()) do
+		if d:IsA("BasePart") then
+			d.Transparency = visible and (d:GetAttribute("OrigTransparency") or 0) or 1
+		end
 	end
 end
 

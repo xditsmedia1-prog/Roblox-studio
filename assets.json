@@ -1,0 +1,58 @@
+{
+  "project": "RobloxStoryVault",
+  "place_name": "MasterStoryTemplate",
+  "place_id": 92444617370448,
+  "universe_id": 10797983872,
+  "forgegui_project_id": "1ddd7efa-2c8d-4493-99da-1d418fdc2e3e",
+  "forgegui_jobs": {
+    "faces_sheet_3x2": {
+      "job_id": "f2a64abf-fc95-4ffb-aadc-06061b01ce43",
+      "request_id": "rsv-facesheet-3x2-v1",
+      "tool": "generation_image",
+      "status": "succeeded",
+      "billing": "commitDeferred (exact credit amount not exposed by ForgeMCP)"
+    },
+    "cafe_poster_rejected": {
+      "job_id": "e351441a-cbe2-4d09-9d6d-4f2cf4e5ca26",
+      "request_id": "rsv-cafe-poster-v1",
+      "tool": "generation_image",
+      "status": "succeeded_visually_rejected",
+      "reason": "Generated off-topic text 'FLOOD ESCAPE WATER LEVEL RISING!'; replaced locally with cafe_poster_final.png (0 credits)"
+    }
+  },
+  "faces": {
+    "smile": "rbxassetid://113217875639605",
+    "shy_blush": "rbxassetid://137415524028426",
+    "talk_open": "rbxassetid://140579889360274",
+    "shocked": "rbxassetid://99006209002996",
+    "sad": "rbxassetid://88326722453296",
+    "determined": "rbxassetid://74017032770221",
+    "blink": "rbxassetid://85714987941339",
+    "aged": "rbxassetid://72755457920624"
+  },
+  "decals": {
+    "cafe_poster_final": "rbxassetid://79806338344796"
+  },
+  "hero_props_studio_generate_mesh_0_credits": {
+    "yellow_umbrella": "rbxassetid://77664621004515",
+    "coffee_mug": "rbxassetid://140255352489441",
+    "cafe_toast_plate": "rbxassetid://91485731471561"
+  },
+  "catalog_ids": {
+    "leo_hair_candidates": [1772336109, 15279529519, 16004976961],
+    "maya_hair_candidates": [14864038848, 14414377977],
+    "maya_scarf_candidates": [15287475114, 133261431605304],
+    "leo_backpack_candidates": [11148975227, 18166289334],
+    "leo_shirt_candidates": [15135369029, 6817379074],
+    "maya_shirt_candidates": [6166182947, 10867777944],
+    "dark_jeans_candidates": [7718540287, 5573467448]
+  },
+  "creator_store_env_candidates": {
+    "japanese_city": 8414600861,
+    "cyberpunk_sushi_restaurant": 12438911218,
+    "macks_bus_stop": 12753364450,
+    "cyberpunk_city_skyline": 11332829712,
+    "signage_kiosk": 125307231990576,
+    "park_bench_lamp": 8753656874
+  }
+}

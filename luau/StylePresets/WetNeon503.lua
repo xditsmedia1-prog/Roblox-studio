@@ -13,12 +13,12 @@ return {
 	exposureCompensation = 0.15,
 	shadowSoftness = 0.2,
 	atmosphere = {
-		Density = 0.4,
-		Offset = 0.1,
-		Color = Color3.fromRGB(36, 70, 104),
-		Decay = Color3.fromRGB(16, 32, 54),
-		Glare = 0.45,
-		Haze = 1.9,
+		Density = 0.32,
+		Offset = 0.12,
+		Color = Color3.fromRGB(36, 70, 108),
+		Decay = Color3.fromRGB(14, 28, 52),
+		Glare = 0.42,
+		Haze = 2.2,
 	},
 	bloom = {
 		Intensity = 0.65,
